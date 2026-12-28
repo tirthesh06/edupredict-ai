@@ -1,0 +1,46 @@
+{
+  "generated_at": "2026-12-27T17:36:07.625156+00:00",
+  "unique_dte_colleges": 361,
+  "raw_cutoff_rows_parsed": 125633,
+  "rejected_rows": 87,
+  "duplicates_removed": 103886,
+  "valid_unique_records_ready_for_import": 21660,
+  "breakdown_by_year_round_quota": [
+    {
+      "academic_year": 2022,
+      "counselling_round": "Round 1",
+      "seat_quota": "Maharashtra State",
+      "valid_unique_records": 4038
+    },
+    {
+      "academic_year": 2023,
+      "counselling_round": "Round 1",
+      "seat_quota": "Maharashtra State",
+      "valid_unique_records": 4414
+    },
+    {
+      "academic_year": 2024,
+      "counselling_round": "Round 1",
+      "seat_quota": "All India",
+      "valid_unique_records": 908
+    },
+    {
+      "academic_year": 2024,
+      "counselling_round": "Round 1",
+      "seat_quota": "Maharashtra State",
+      "valid_unique_records": 4554
+    },
+    {
+      "academic_year": 2024,
+      "counselling_round": "Round 2",
+      "seat_quota": "Maharashtra State",
+      "valid_unique_records": 4124
+    },
+    {
+      "academic_year": 2024,
+      "counselling_round": "Round 3",
+      "seat_quota": "Maharashtra State",
+      "valid_unique_records": 3622
+    }
+  ]
+}

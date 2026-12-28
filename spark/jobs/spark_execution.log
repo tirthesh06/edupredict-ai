@@ -1,0 +1,6 @@
+[2026-12-28T02:52:37.225446+00:00] Starting real Apache Spark 3.5.4 execution on Python 3.13.3
+[2026-12-28T02:52:37.225508+00:00] JAVA_HOME=D:\tools\java17\jdk-17.0.21.1+2
+[2026-12-28T02:52:41.425529+00:00] SparkSession created: appName=EduPredict_AI_Distributed_Analytics, sparkVersion=3.5.4
+[2026-12-28T02:52:48.720719+00:00] Loaded Spark DataFrames: colleges=3697, admission_cutoffs=38745
+[2026-12-28T02:52:53.999694+00:00] Aggregations complete: states=32, mh_districts=96, official_cutoffs=26820, year_exam_groups=7
+[2026-12-28T02:52:54.517712+00:00] SparkSession stopped cleanly. Report written to spark_execution_report.json

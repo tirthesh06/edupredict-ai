@@ -1,0 +1,10 @@
+{
+  "generated_at": "2026-12-27T17:44:27.805191+00:00",
+  "orcr_files_found": 0,
+  "records_parsed": 0,
+  "records_validated": 0,
+  "records_rejected": 0,
+  "duplicates_removed": 0,
+  "status": "NO_ORCR_EXPORT_FILES_PRESENT",
+  "reason": "JoSAA OR-CR portals (currentorcr.aspx / openingclosingrankarchieve.aspx) use ASP.NET WebForms interactive postbacks (__VIEWSTATE). No bulk CSV/Excel OR-CR files are publicly exposed without manual browser export."
+}

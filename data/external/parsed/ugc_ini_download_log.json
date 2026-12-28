@@ -1,0 +1,47 @@
+[
+  {
+    "source_name": "UGC - Central University",
+    "url": "https://www.ugc.gov.in/universitydetails/university?type=ddmCMsxJZgXH2S/m0uMOKQ==",
+    "filename": "ugc_central_university.html",
+    "retrieved_at": "2026-12-27T16:55:03.701283+00:00",
+    "http_status": 200,
+    "sha256": "12b745e9e3c323e0a793e1ff1468d26e44204b7b9ed59cc89849f4dc96df3dc3",
+    "rows_parsed": 0
+  },
+  {
+    "source_name": "UGC - State University",
+    "url": "https://www.ugc.gov.in/universitydetails/university?type=LZ1FUMk6U2JWGNLvhWfVSA==",
+    "filename": "ugc_state_university.html",
+    "retrieved_at": "2026-12-27T16:55:06.277186+00:00",
+    "http_status": 200,
+    "sha256": "62c7cb4ae8b955d2e7ffbc9f3dc9c33027fd4093e650df19306d844b45d31680",
+    "rows_parsed": 0
+  },
+  {
+    "source_name": "UGC - Deemed University",
+    "url": "https://www.ugc.gov.in/universitydetails/university?type=UCL6fMspL2LJS89kv++N3A==",
+    "filename": "ugc_deemed_university.html",
+    "retrieved_at": "2026-12-27T16:55:06.998262+00:00",
+    "http_status": 200,
+    "sha256": "5e71d39ae581f4d8663b5eebfd9900943660e457468621b5b9f70468533afff4",
+    "rows_parsed": 0
+  },
+  {
+    "source_name": "UGC - State Private University",
+    "url": "https://www.ugc.gov.in/universitydetails/university?type=0wBmFB1Rb4JGVzq9UP/iOg==",
+    "filename": "ugc_state_private_university.html",
+    "retrieved_at": "2026-12-27T16:55:07.709246+00:00",
+    "http_status": 200,
+    "sha256": "651a741b3ee14008995f09223b7337a74d7111d9bfe2595cd5148e6171b37bbb",
+    "rows_parsed": 0
+  },
+  {
+    "source_name": "Ministry of Education / DoHE - Institutions of National Importance",
+    "url": "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
+    "filename": "dohe_institutions_of_national_importance.pdf",
+    "retrieved_at": "2026-12-27T16:55:08.338939+00:00",
+    "http_status": 200,
+    "sha256": "f01116f4776465796ee1e4fe7cd3ad50fc9dc14054a956f5a7602e91bdd2a137",
+    "rows_parsed": 5
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "name": "National Scholarship Portal (NSP) \u2014 Central Sector Scheme of Scholarships",
+    "authority": "Ministry of Education, Government of India",
+    "scope": "Central Government",
+    "eligibility": "Top 20th percentile in Class 12 board exams; family income <= Rs. 4.5 Lakh/annum",
+    "official_url": "https://scholarships.gov.in/",
+    "status": "VERIFIED_OFFICIAL"
+  },
+  {
+    "name": "MahaDBT \u2014 Rajarshi Chhatrapati Shahu Maharaj Shikshan Shulkh Shishyavritti Scheme (EBC)",
+    "authority": "Directorate of Technical Education / Higher Education, Government of Maharashtra",
+    "scope": "Maharashtra State",
+    "eligibility": "Maharashtra domicile admitted via CAP; family income <= Rs. 8 Lakh/annum",
+    "official_url": "https://mahadbt.maharashtra.gov.in/",
+    "status": "VERIFIED_OFFICIAL"
+  },
+  {
+    "name": "MahaDBT \u2014 Post-Matric Scholarship to SC / ST / OBC / VJNT / SBC Students",
+    "authority": "Social Justice & Tribal Development Dept, Government of Maharashtra",
+    "scope": "Maharashtra State",
+    "eligibility": "Maharashtra domicile belonging to eligible reserved categories",
+    "official_url": "https://mahadbt.maharashtra.gov.in/",
+    "status": "VERIFIED_OFFICIAL"
+  },
+  {
+    "name": "AICTE Pragati Scholarship Scheme for Girl Students",
+    "authority": "All India Council for Technical Education (AICTE)",
+    "scope": "Central Government (Technical)",
+    "eligibility": "Girl students admitted to 1st year AICTE-approved Degree/Diploma; income <= Rs. 8 Lakh",
+    "official_url": "https://www.aicte-india.org/schemes/students-development-schemes/Pragati",
+    "status": "VERIFIED_OFFICIAL"
+  },
+  {
+    "name": "AICTE Saksham Scholarship Scheme for Specially Abled Students",
+    "authority": "All India Council for Technical Education (AICTE)",
+    "scope": "Central Government (Technical)",
+    "eligibility": "Specially-abled students (>=40% disability) in AICTE-approved institutions",
+    "official_url": "https://www.aicte-india.org/schemes/students-development-schemes/Saksham",
+    "status": "VERIFIED_OFFICIAL"
+  }
+]

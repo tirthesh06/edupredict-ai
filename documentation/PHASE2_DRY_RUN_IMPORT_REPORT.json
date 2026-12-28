@@ -1,0 +1,21 @@
+{
+  "dry_run_at": "2026-12-27T17:33:54.310802+00:00",
+  "database_modified": false,
+  "colleges_parsed": 354,
+  "colleges_ready_to_insert": 354,
+  "colleges_matched_by_exact_name": 1,
+  "cutoffs_raw_parsed": 79350,
+  "cutoffs_valid_unique_ready_to_insert": 12308,
+  "cutoffs_duplicates_removed": 67016,
+  "cutoffs_rejected": 26,
+  "academic_years_covered": [
+    2024
+  ],
+  "rounds_covered": [
+    "Round 1",
+    "Round 2",
+    "Round 3"
+  ],
+  "verification_status": "VERIFIED_OFFICIAL",
+  "ready_for_phase3_import": true
+}

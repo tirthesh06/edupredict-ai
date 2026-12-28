@@ -1,0 +1,10 @@
+{
+  "source_file": "data/sample/sample_admissions.csv",
+  "output_file": "data/processed/admissions_cleaned.csv",
+  "initial_rows": 6000,
+  "cleaned_rows": 6000,
+  "missing_values_before": 0,
+  "missing_values_after": 0,
+  "duplicates_removed": 0,
+  "is_synthetic": true
+}

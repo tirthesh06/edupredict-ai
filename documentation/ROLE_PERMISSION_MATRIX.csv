@@ -1,0 +1,11 @@
+route_or_endpoint,public,student,consultant,admin
+/,ALLOW,ALLOW,ALLOW,ALLOW
+/login & /register,ALLOW,ALLOW,ALLOW,ALLOW
+/student/*,DENY,ALLOW,DENY,ALLOW
+/consultant/*,DENY,DENY,ALLOW,ALLOW
+/admin/*,DENY,DENY,DENY,ALLOW
+POST /api/auth/register (role=admin),DENY (403),DENY (403),DENY (403),DENY (403)
+GET /api/students,DENY (401),DENY (403),ALLOW,ALLOW
+POST /api/ml/train,DENY (401),DENY (403),DENY (403),ALLOW
+GET /api/auth/users,DENY (401),DENY (403),DENY (403),ALLOW
+PUT /api/auth/users/{id}/role,DENY (401),DENY (403),DENY (403),ALLOW

@@ -1,0 +1,18 @@
+{
+  "dry_run_at": "2026-12-27T17:47:08.924252+00:00",
+  "database_modified": false,
+  "backup_file": "backups/edupredict_pre_cleanup_backup.db",
+  "backup_integrity_check": "ok",
+  "synthetic_records_marked_for_removal": {
+    "colleges": 47,
+    "admission_cutoffs": 11925,
+    "admission_records": 1000,
+    "students": 100
+  },
+  "official_and_user_records_preserved": {
+    "official_colleges": 2306,
+    "official_cutoffs": 21418,
+    "registered_users": 21
+  },
+  "confirmation_required_for_destructive_cleanup": true
+}

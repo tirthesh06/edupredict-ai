@@ -1,0 +1,15 @@
+element,theme,foreground_hex,background_hex,contrast_ratio,wcag_target,status
+Primary Body Text (--text-primary on --bg-card),Light,#0f172a,#ffffff,17.85:1,4.5:1,PASS
+Primary Body Text (--text-primary on --bg-card),Dark,#f8fafc,#0f172a,17.11:1,4.5:1,PASS
+Secondary Text (--text-secondary on --bg-card),Light,#334155,#ffffff,10.35:1,4.5:1,PASS
+Secondary Text (--text-secondary on --bg-card),Dark,#e2e8f0,#0f172a,14.07:1,4.5:1,PASS
+Muted Text (--text-muted on --bg-card),Light,#475569,#ffffff,7.58:1,4.5:1,PASS
+Muted Text (--text-muted on --bg-card),Dark,#cbd5e1,#0f172a,11.33:1,4.5:1,PASS
+Input Text (--text-primary on --input-bg),Light,#0f172a,#ffffff,17.85:1,4.5:1,PASS
+Input Text (--text-primary on --input-bg),Dark,#f8fafc,#1e293b,13.99:1,4.5:1,PASS
+Primary CTA Button (white on blue-600),Both,#ffffff,#2563eb,5.17:1,4.5:1,PASS
+Link Color (--link-color on --bg-card),Light,#1d4ed8,#ffffff,6.70:1,4.5:1,PASS
+Link Color (--link-color on --bg-card),Dark,#60a5fa,#0f172a,6.92:1,4.5:1,PASS
+Footer Subtitle (slate-300 on navy-900),Both,#cbd5e1,#0B192C,11.57:1,4.5:1,PASS
+Avg Package Bar (#10b981 on Dark Card),Dark,#10b981,#0f172a,7.67:1,3.0:1,PASS
+Avg Closing Rank Bar (#3b82f6 on Dark Card),Dark,#3b82f6,#0f172a,5.28:1,3.0:1,PASS

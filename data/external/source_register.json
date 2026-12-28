@@ -1,0 +1,215 @@
+{
+  "generated_at": "2026-12-27T16:50:52.306824+00:00",
+  "portals_probed": [
+    {
+      "source_name": "NIRF Official Portal",
+      "url": "https://www.nirfindia.org/",
+      "retrieved_at": "2026-12-27T16:50:12.259366+00:00",
+      "http_status": 403,
+      "accessible": false,
+      "notes": "HTTP 403",
+      "final_url": "https://www.nirfindia.org/"
+    },
+    {
+      "source_name": "AISHE Dashboard",
+      "url": "https://dashboard.aishe.gov.in/",
+      "retrieved_at": "2026-12-27T16:50:13.600590+00:00",
+      "http_status": null,
+      "accessible": false,
+      "notes": "Request failed: HTTPSConnectionPool(host='dashboard.aishe.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] cer"
+    },
+    {
+      "source_name": "AICTE India",
+      "url": "https://www.aicte-india.org/",
+      "retrieved_at": "2026-12-27T16:50:17.034199+00:00",
+      "http_status": null,
+      "accessible": false,
+      "notes": "Request failed: HTTPSConnectionPool(host='www.aicte-india.org', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.aicte-india.org', port=443) at"
+    },
+    {
+      "source_name": "UGC India",
+      "url": "https://www.ugc.gov.in/",
+      "retrieved_at": "2026-12-27T16:50:28.360255+00:00",
+      "http_status": 200,
+      "accessible": true,
+      "notes": "HTTP 200 OK (172399 bytes)",
+      "final_url": "https://www.ugc.gov.in/"
+    },
+    {
+      "source_name": "JoSAA Portal",
+      "url": "https://josaa.nic.in/",
+      "retrieved_at": "2026-12-27T16:50:30.778541+00:00",
+      "http_status": 200,
+      "accessible": true,
+      "notes": "HTTP 200; ASP.NET interactive/CAPTCHA-gated cutoff portal (requires manual browser interaction for seat/cutoff queries)",
+      "final_url": "https://josaa.nic.in/"
+    },
+    {
+      "source_name": "JoSAA Admissions",
+      "url": "https://josaa.admissions.nic.in/",
+      "retrieved_at": "2026-12-27T16:50:31.619269+00:00",
+      "http_status": 200,
+      "accessible": true,
+      "notes": "HTTP 200; ASP.NET interactive/CAPTCHA-gated cutoff portal (requires manual browser interaction for seat/cutoff queries)",
+      "final_url": "https://josaa.admissions.nic.in/"
+    },
+    {
+      "source_name": "Maharashtra CET Cell",
+      "url": "https://cetcell.mahacet.org/",
+      "retrieved_at": "2026-12-27T16:50:34.392672+00:00",
+      "http_status": 200,
+      "accessible": true,
+      "notes": "HTTP 200 OK (299720 bytes)",
+      "final_url": "https://cetcell.mahacet.org/"
+    },
+    {
+      "source_name": "MCC Medical Counselling",
+      "url": "https://mcc.nic.in/",
+      "retrieved_at": "2026-12-27T16:50:37.806481+00:00",
+      "http_status": 403,
+      "accessible": false,
+      "notes": "HTTP 403",
+      "final_url": "https://mcc.nic.in/"
+    },
+    {
+      "source_name": "NTA Official",
+      "url": "https://nta.ac.in/",
+      "retrieved_at": "2026-12-27T16:50:38.499610+00:00",
+      "http_status": 200,
+      "accessible": true,
+      "notes": "HTTP 200 OK (764921 bytes)",
+      "final_url": "https://nta.ac.in/"
+    },
+    {
+      "source_name": "NTA CUET UG",
+      "url": "https://exams.nta.ac.in/CUET-UG/",
+      "retrieved_at": "2026-12-27T16:50:40.048832+00:00",
+      "http_status": 404,
+      "accessible": false,
+      "notes": "HTTP 404",
+      "final_url": "https://exams.nta.ac.in/CUET-UG/"
+    },
+    {
+      "source_name": "data.gov.in OGD",
+      "url": "https://data.gov.in/",
+      "retrieved_at": "2026-12-27T16:50:40.875735+00:00",
+      "http_status": 403,
+      "accessible": false,
+      "notes": "HTTP 403",
+      "final_url": "https://www.data.gov.in/"
+    }
+  ],
+  "nirf_downloads": [
+    {
+      "year": 2024,
+      "category": "Engineering",
+      "url": "https://www.nirfindia.org/Rankings/2024/EngineeringRanking.html",
+      "filename": "nirf_2024_engineering.html",
+      "retrieved_at": "2026-12-27T16:50:43.698394+00:00",
+      "http_status": 403,
+      "sha256": null,
+      "rows_parsed": 0
+    },
+    {
+      "year": 2024,
+      "category": "Medical",
+      "url": "https://www.nirfindia.org/Rankings/2024/MedicalRanking.html",
+      "filename": "nirf_2024_medical.html",
+      "retrieved_at": "2026-12-27T16:50:44.255962+00:00",
+      "http_status": 403,
+      "sha256": null,
+      "rows_parsed": 0
+    },
+    {
+      "year": 2024,
+      "category": "University",
+      "url": "https://www.nirfindia.org/Rankings/2024/UniversityRanking.html",
+      "filename": "nirf_2024_university.html",
+      "retrieved_at": "2026-12-27T16:50:44.797520+00:00",
+      "http_status": 403,
+      "sha256": null,
+      "rows_parsed": 0
+    },
+    {
+      "year": 2024,
+      "category": "College",
+      "url": "https://www.nirfindia.org/Rankings/2024/CollegeRanking.html",
+      "filename": "nirf_2024_college.html",
+      "retrieved_at": "2026-12-27T16:50:45.374324+00:00",
+      "http_status": 403,
+      "sha256": null,
+      "rows_parsed": 0
+    },
+    {
+      "year": 2024,
+      "category": "Overall",
+      "url": "https://www.nirfindia.org/Rankings/2024/OverallRanking.html",
+      "filename": "nirf_2024_overall.html",
+      "retrieved_at": "2026-12-27T16:50:45.920091+00:00",
+      "http_status": 403,
+      "sha256": null,
+      "rows_parsed": 0
+    },
+    {
+      "year": 2023,
+      "category": "Engineering",
+      "url": "https://www.nirfindia.org/Rankings/2023/EngineeringRanking.html",
+      "filename": "nirf_2023_engineering.html",
+      "retrieved_at": "2026-12-27T16:50:46.536515+00:00",
+      "http_status": 403,
+      "sha256": null,
+      "rows_parsed": 0
+    },
+    {
+      "year": 2023,
+      "category": "Medical",
+      "url": "https://www.nirfindia.org/Rankings/2023/MedicalRanking.html",
+      "filename": "nirf_2023_medical.html",
+      "retrieved_at": "2026-12-27T16:50:47.052488+00:00",
+      "http_status": 403,
+      "sha256": null,
+      "rows_parsed": 0
+    },
+    {
+      "year": 2023,
+      "category": "University",
+      "url": "https://www.nirfindia.org/Rankings/2023/UniversityRanking.html",
+      "filename": "nirf_2023_university.html",
+      "retrieved_at": "2026-12-27T16:50:47.593402+00:00",
+      "http_status": 403,
+      "sha256": null,
+      "rows_parsed": 0
+    },
+    {
+      "year": 2022,
+      "category": "Engineering",
+      "url": "https://www.nirfindia.org/2022/EngineeringRanking.html",
+      "filename": "nirf_2022_engineering.html",
+      "retrieved_at": "2026-12-27T16:50:48.210398+00:00",
+      "http_status": 403,
+      "sha256": null,
+      "rows_parsed": 0
+    },
+    {
+      "year": 2022,
+      "category": "Medical",
+      "url": "https://www.nirfindia.org/2022/MedicalRanking.html",
+      "filename": "nirf_2022_medical.html",
+      "retrieved_at": "2026-12-27T16:50:50.105141+00:00",
+      "http_status": 403,
+      "sha256": null,
+      "rows_parsed": 0
+    },
+    {
+      "year": 2021,
+      "category": "Engineering",
+      "url": "https://www.nirfindia.org/2021/EngineeringRanking.html",
+      "filename": "nirf_2021_engineering.html",
+      "retrieved_at": "2026-12-27T16:50:50.672682+00:00",
+      "http_status": 403,
+      "sha256": null,
+      "rows_parsed": 0
+    }
+  ],
+  "total_nirf_rows_parsed": 0
+}

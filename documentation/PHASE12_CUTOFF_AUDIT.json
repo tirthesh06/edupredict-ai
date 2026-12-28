@@ -1,0 +1,110 @@
+{
+  "timestamp_utc": "2026-12-27T18:37:22.993548+00:00",
+  "total_official_cutoffs": 26820,
+  "total_synthetic_cutoffs": 11925,
+  "josaa_official_cutoffs": 0,
+  "neet_mcc_official_cutoffs": 0,
+  "official_cutoffs_by_exam_year": [
+    {
+      "exam": "JEE Main (MHT-CET AI)",
+      "academic_year": 2024,
+      "count": 574
+    },
+    {
+      "exam": "MAH-MBA/MMS CET",
+      "academic_year": 2025,
+      "count": 4166
+    },
+    {
+      "exam": "MHT CET",
+      "academic_year": 2022,
+      "count": 4038
+    },
+    {
+      "exam": "MHT CET",
+      "academic_year": 2023,
+      "count": 4414
+    },
+    {
+      "exam": "MHT CET",
+      "academic_year": 2024,
+      "count": 12300
+    },
+    {
+      "exam": "MHT CET (AI)",
+      "academic_year": 2024,
+      "count": 92
+    },
+    {
+      "exam": "MHT CET (Pharmacy)",
+      "academic_year": 2024,
+      "count": 1236
+    }
+  ],
+  "source_probes": [
+    {
+      "source": "JoSAA Portal",
+      "url": "https://josaa.nic.in/",
+      "scope": "JEE Main / JEE Advanced (IIT/NIT/IIIT/GFTI)",
+      "http_status": 200,
+      "is_aspnet_postback": false,
+      "has_direct_csv_xlsx": false,
+      "status": "ACCESSIBLE"
+    },
+    {
+      "source": "JoSAA OR-CR Archive",
+      "url": "https://josaa.admissions.nic.in/applicant/SeatAllotmentResult/CurrentORCR.aspx",
+      "scope": "JoSAA Opening & Closing Ranks",
+      "http_status": 200,
+      "is_aspnet_postback": true,
+      "has_direct_csv_xlsx": false,
+      "status": "MANUAL_ACTION_REQUIRED"
+    },
+    {
+      "source": "CSAB Special Round",
+      "url": "https://csab.nic.in/",
+      "scope": "NIT+ System Special Counselling",
+      "http_status": 200,
+      "is_aspnet_postback": false,
+      "has_direct_csv_xlsx": false,
+      "status": "ACCESSIBLE"
+    },
+    {
+      "source": "MCC NEET UG",
+      "url": "https://mcc.nic.in/ug-medical-counselling/",
+      "scope": "NEET UG AIQ / Central Medical & Dental",
+      "http_status": 200,
+      "is_aspnet_postback": false,
+      "has_direct_csv_xlsx": false,
+      "status": "ACCESSIBLE"
+    },
+    {
+      "source": "NTA JEE Main",
+      "url": "https://jeemain.nta.nic.in/",
+      "scope": "JEE Main Information & Notices",
+      "http_status": 200,
+      "is_aspnet_postback": false,
+      "has_direct_csv_xlsx": false,
+      "status": "ACCESSIBLE"
+    },
+    {
+      "source": "NTA CUET UG",
+      "url": "https://exams.nta.ac.in/CUET-UG/",
+      "scope": "CUET UG University Entrance",
+      "http_status": null,
+      "is_aspnet_postback": false,
+      "has_direct_csv_xlsx": false,
+      "status": "BLOCKED",
+      "error": "HTTPError: HTTP Error 404: The requested content does not exist."
+    },
+    {
+      "source": "Maharashtra CET Cell",
+      "url": "https://cetcell.mahacet.org/",
+      "scope": "MHT-CET Engineering / Pharmacy / MBA / Law",
+      "http_status": 200,
+      "is_aspnet_postback": false,
+      "has_direct_csv_xlsx": false,
+      "status": "ACCESSIBLE"
+    }
+  ]
+}

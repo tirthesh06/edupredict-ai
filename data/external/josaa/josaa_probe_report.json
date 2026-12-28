@@ -1,0 +1,132 @@
+{
+  "probed_at": "2026-12-27T17:38:43.955506+00:00",
+  "portals": [
+    {
+      "name": "JoSAA Main",
+      "url": "https://josaa.nic.in/",
+      "http_status": 200,
+      "links_found": [
+        {
+          "text": "Seat Matrix",
+          "href": "https://josaa.nic.in/seat-matrix/"
+        },
+        {
+          "text": "Opening and Closing Ranks",
+          "href": "https://josaa.nic.in/or-cr/"
+        },
+        {
+          "text": "Archive",
+          "href": "https://josaa.nic.in/archive/"
+        },
+        {
+          "text": "Public Notice for PAF",
+          "href": "https://cdnbbsr.s3waas.gov.in/s313111c20aee51aeb480ecbd988cd8cc9/uploads/2026/07/202607211025780653.pdf"
+        },
+        {
+          "text": "https://www.iitk.ac.in/ doaa/data/Notification- Admission-through- Olympiads2627.pdf",
+          "href": "https://www.iitk.ac.in/doaa/data/Notification-Admission-through-Olympiads2627.pdf"
+        },
+        {
+          "text": "SEA/FACE/SCOPE channels of admission to IITs",
+          "href": "https://cdnbbsr.s3waas.gov.in/s313111c20aee51aeb480ecbd988cd8cc9/uploads/2026/06/202606041084821469.pdf"
+        }
+      ],
+      "access_notes": "HTTP 200 OK",
+      "final_url": "https://josaa.nic.in/",
+      "bytes": 93476
+    },
+    {
+      "name": "JoSAA Admissions",
+      "url": "https://josaa.admissions.nic.in/",
+      "http_status": 200,
+      "links_found": [],
+      "access_notes": "HTTP 200 OK",
+      "final_url": "https://josaa.admissions.nic.in/",
+      "bytes": 721
+    },
+    {
+      "name": "JoSAA OR-CR Archive",
+      "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/openingclosingrankarchieve.aspx",
+      "http_status": 200,
+      "links_found": [],
+      "access_notes": "ASP.NET WebForms (__VIEWSTATE) / interactive postback or CAPTCHA-gated",
+      "final_url": "https://josaa.admissions.nic.in/applicant/seatmatrix/openingclosingrankarchieve.aspx",
+      "bytes": 21000
+    },
+    {
+      "name": "JoSAA OR-CR Live",
+      "url": "https://josaa.admissions.nic.in/applicant/Result/OpeningClosingRank.aspx",
+      "http_status": 404,
+      "links_found": [],
+      "access_notes": "HTTP 404",
+      "final_url": "https://josaa.admissions.nic.in/applicant/error404.html?aspxerrorpath=/applicant/Result/OpeningClosingRank.aspx",
+      "bytes": 103
+    },
+    {
+      "name": "CSAB Official",
+      "url": "https://csab.nic.in/",
+      "http_status": 200,
+      "links_found": [
+        {
+          "text": "Archive",
+          "href": "https://csab.nic.in/archive/"
+        },
+        {
+          "text": "Refund Status of CSAB-2026 (30-11-2026)",
+          "href": "https://cdnbbsr.s3waas.gov.in/s305a70454516ecd9194c293b0e415777f/uploads/2026/09/20261130282846548.pdf"
+        },
+        {
+          "text": "Public Notice (08-09-2026)",
+          "href": "https://cdnbbsr.s3waas.gov.in/s305a70454516ecd9194c293b0e415777f/uploads/2026/09/202609082124723834.pdf"
+        },
+        {
+          "text": "CSAB Special Opening and Closing Ranks 2026",
+          "href": "https://admissions.nic.in/csabspl/Applicant/seatallotmentresult/currentorcr.aspx"
+        },
+        {
+          "text": "Important Questions Answers for DASA 2026 (UG) and CSAB Special Rounds 2026",
+          "href": "https://cdnbbsr.s3waas.gov.in/s305a70454516ecd9194c293b0e415777f/uploads/2026/07/20260720495838949.pdf"
+        },
+        {
+          "text": "State wise List of Verification Centers (VCs) and Help Centers (HCs) for NIT+ System",
+          "href": "https://cdnbbsr.s3waas.gov.in/s305a70454516ecd9194c293b0e415777f/uploads/2026/07/202607201184358180.pdf"
+        },
+        {
+          "text": "List of Verification Centers (VC) for each Participating Institute (PI)",
+          "href": "https://cdnbbsr.s3waas.gov.in/s305a70454516ecd9194c293b0e415777f/uploads/2026/07/202607201153201599.pdf"
+        },
+        {
+          "text": "State wise List of Verification Centers (VCs) and Help Centers (HCs) for NIT+ System",
+          "href": "https://cdnbbsr.s3waas.gov.in/s305a70454516ecd9194c293b0e415777f/uploads/2026/07/202607201991819080.pdf"
+        },
+        {
+          "text": "State wise List of Reporting Centers for Physical Verification of PwD Candidates (NIT+ Sys",
+          "href": "https://cdnbbsr.s3waas.gov.in/s305a70454516ecd9194c293b0e415777f/uploads/2026/07/202607201160773590.pdf"
+        },
+        {
+          "text": "Top 20 percentile- Category wise cut-off marks (out of 500) for 2026",
+          "href": "https://cdnbbsr.s3waas.gov.in/s305a70454516ecd9194c293b0e415777f/uploads/2026/07/20260720141310268.pdf"
+        },
+        {
+          "text": "Top 20 percentile- Category wise cut-off marks (out of 500) for 2025",
+          "href": "https://cdnbbsr.s3waas.gov.in/s305a70454516ecd9194c293b0e415777f/uploads/2026/07/20260720683739754.pdf"
+        },
+        {
+          "text": "Top 20 percentile- Category wise cut-off marks (out of 500) for 2024",
+          "href": "https://cdnbbsr.s3waas.gov.in/s305a70454516ecd9194c293b0e415777f/uploads/2026/07/20260720312244230.pdf"
+        },
+        {
+          "text": "DASA (UG) 2024 Closing Ranks",
+          "href": "https://dasanit.org/dasa2024/"
+        },
+        {
+          "text": "CSAB Special Opening and Closing Ranks of Previous Year",
+          "href": "https://admissions.nic.in/csabspl/Applicant/seatallotmentresult/openingclosingrankarchieve.aspx"
+        }
+      ],
+      "access_notes": "HTTP 200 OK",
+      "final_url": "https://csab.nic.in/",
+      "bytes": 86484
+    }
+  ]
+}

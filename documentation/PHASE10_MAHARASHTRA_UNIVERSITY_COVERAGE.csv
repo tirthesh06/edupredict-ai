@@ -1,0 +1,12 @@
+university,status,records_imported,notes
+Gondwana University Gadchiroli,EXTRACTED_AND_IMPORTED,41,Official 9-page PDF (College List 219.pdf); 41 Gadchiroli active colleges imported
+Dr. BAMU Chhatrapati Sambhajinagar,PROBED_PDFS_FOUND,0,District PDFs discovered at /affiliated-colleges
+SRTMUN Nanded,PROBED_TABLES_FOUND,0,3 HTML tables discovered at /affiliated-colleges
+KBC NMU Jalgaon,PROBED_PORTAL,0,Affiliation section discovered
+SPPU Pune,PROBED_PORTAL,0,Circulars portal discovered
+University of Mumbai,PROBED_PORTAL,0,Portal accessible
+RTMNU Nagpur,PROBED_PORTAL,0,Portal accessible
+Shivaji University Kolhapur,PROBED_PORTAL,0,Portal accessible
+SGBAU Amravati,PROBED_PORTAL,0,Portal accessible
+PAH Solapur University,PROBED_PORTAL,0,DigitalUniversity portal
+SNDT Women's University,PROBED_PORTAL,0,Portal accessible

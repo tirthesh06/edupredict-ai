@@ -1,0 +1,9 @@
+{
+  "timestamp_utc": "2026-12-27T18:51:33.589117+00:00",
+  "official_colleges": 3650,
+  "synthetic_colleges": 47,
+  "exact_name_state_duplicates": 67,
+  "missing_tuition_fees": 3650,
+  "missing_nirf_rank": 3117,
+  "status": "VALIDATED"
+}

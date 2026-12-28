@@ -1,0 +1,11 @@
+{
+  "batch_id": "PHASE3-0b731728",
+  "imported_at": "2026-12-27T17:36:57.788331+00:00",
+  "colleges_inserted": 0,
+  "colleges_updated": 361,
+  "cutoffs_inserted": 0,
+  "cutoffs_skipped_idempotent": 21660,
+  "total_colleges_in_db": 2353,
+  "total_cutoffs_in_db": 33343,
+  "official_mahacet_cutoffs_in_db": 21418
+}

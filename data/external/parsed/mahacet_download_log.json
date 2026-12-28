@@ -1,0 +1,74 @@
+[
+  {
+    "year": 2024,
+    "round": "Round 1",
+    "quota": "MH",
+    "url": "https://fe2025.mahacet.org/2024/2024ENGG_CAP1_CutOff.pdf",
+    "filename": "2024ENGG_CAP1_CutOff.pdf",
+    "retrieved_at": "2026-12-27T17:27:36.725558+00:00",
+    "http_status": 200,
+    "bytes": 4136871,
+    "sha256": "1e2df4023e8f12ea4dda19d564281e3a5968577b94d640cd7647933065babd8c",
+    "pages": 1590
+  },
+  {
+    "year": 2024,
+    "round": "Round 1",
+    "quota": "AI",
+    "url": "https://fe2025.mahacet.org/2024/2024ENGG_CAP1_AI_CutOff.pdf",
+    "filename": "2024ENGG_CAP1_AI_CutOff.pdf",
+    "retrieved_at": "2026-12-27T17:27:38.843345+00:00",
+    "http_status": 200,
+    "bytes": 470793,
+    "sha256": "55af6d16a07ad298cb05bf9326cc728e40e47b0185dfdf00db1d0ba0390d0033",
+    "pages": 129
+  },
+  {
+    "year": 2024,
+    "round": "Round 2",
+    "quota": "MH",
+    "url": "https://fe2025.mahacet.org/2024/2024ENGG_CAP2_CutOff.pdf",
+    "filename": "2024ENGG_CAP2_CutOff.pdf",
+    "retrieved_at": "2026-12-27T17:27:39.332746+00:00",
+    "http_status": 200,
+    "bytes": 4644290,
+    "sha256": "38436ad4d418b6ba8de8a99da4e0fd6f44b02657183430b7d3622a6f4974bcbc",
+    "pages": 1545
+  },
+  {
+    "year": 2024,
+    "round": "Round 3",
+    "quota": "MH",
+    "url": "https://fe2025.mahacet.org/2024/2024ENGG_CAP3_CutOff.pdf",
+    "filename": "2024ENGG_CAP3_CutOff.pdf",
+    "retrieved_at": "2026-12-27T17:27:40.649231+00:00",
+    "http_status": 200,
+    "bytes": 3517458,
+    "sha256": "9db0899eaf0cd73a8bb00d065a06a434c9b949f05e8713d875a9daaa7172f18c",
+    "pages": 1393
+  },
+  {
+    "year": 2023,
+    "round": "Round 1",
+    "quota": "MH",
+    "url": "https://fe2025.mahacet.org/2023/2023ENGG_CAP1_CutOff.pdf",
+    "filename": "2023ENGG_CAP1_CutOff.pdf",
+    "retrieved_at": "2026-12-27T17:27:42.264602+00:00",
+    "http_status": 200,
+    "bytes": 3612571,
+    "sha256": "dee4246359b17cd9182f775dcf3e645debff58528c382cb110d8d44552188a74",
+    "pages": 1485
+  },
+  {
+    "year": 2022,
+    "round": "Round 1",
+    "quota": "MH",
+    "url": "https://fe2025.mahacet.org/2022/2022ENGG_CAP1_CutOff.pdf",
+    "filename": "2022ENGG_CAP1_CutOff.pdf",
+    "retrieved_at": "2026-12-27T17:27:43.509473+00:00",
+    "http_status": 200,
+    "bytes": 3163569,
+    "sha256": "90b1f40f0fcb2b9cfb1b4f1eb95f3dd78a22e4a2324581bc4998ace15e7fe48c",
+    "pages": 1349
+  }
+]

@@ -1,0 +1,113 @@
+{
+  "status": "trained",
+  "trained_at": "2026-12-27T15:55:14.317266+00:00",
+  "dataset_version": "sample_admissions.csv (SYNTHETIC_DEMO)",
+  "split_strategy": "Chronological (Train: 2021-2024, Test: 2025)",
+  "train_records": 4773,
+  "test_records": 1227,
+  "best_model": "logistic_regression",
+  "models": [
+    {
+      "accuracy": 0.7702,
+      "precision": 0.7799,
+      "recall": 0.7774,
+      "f1_score": 0.7786,
+      "roc_auc": 0.8489,
+      "confusion_matrix": [
+        [
+          449,
+          140
+        ],
+        [
+          142,
+          496
+        ]
+      ],
+      "key": "logistic_regression",
+      "display_name": "Logistic Regression",
+      "train_time_sec": 0.007
+    },
+    {
+      "accuracy": 0.7425,
+      "precision": 0.7439,
+      "recall": 0.7696,
+      "f1_score": 0.7565,
+      "roc_auc": 0.8273,
+      "confusion_matrix": [
+        [
+          420,
+          169
+        ],
+        [
+          147,
+          491
+        ]
+      ],
+      "key": "decision_tree",
+      "display_name": "Decision Tree",
+      "train_time_sec": 0.236
+    },
+    {
+      "accuracy": 0.7726,
+      "precision": 0.7691,
+      "recall": 0.8041,
+      "f1_score": 0.7862,
+      "roc_auc": 0.8391,
+      "confusion_matrix": [
+        [
+          435,
+          154
+        ],
+        [
+          125,
+          513
+        ]
+      ],
+      "key": "random_forest",
+      "display_name": "Random Forest",
+      "train_time_sec": 1.927
+    },
+    {
+      "accuracy": 0.7759,
+      "precision": 0.7746,
+      "recall": 0.8025,
+      "f1_score": 0.7883,
+      "roc_auc": 0.8459,
+      "confusion_matrix": [
+        [
+          440,
+          149
+        ],
+        [
+          126,
+          512
+        ]
+      ],
+      "key": "gradient_boosting",
+      "display_name": "Gradient Boosting",
+      "train_time_sec": 2.624
+    }
+  ],
+  "unsupervised_models": {
+    "kmeans_clustering": {
+      "clusters": 4,
+      "records": 250,
+      "cluster_sizes": [
+        48,
+        39,
+        117,
+        46
+      ],
+      "artifact_path": "ml/saved_models/kmeans/model.joblib"
+    },
+    "collaborative_filtering_svd": {
+      "latent_components": 8,
+      "colleges_indexed": 47,
+      "artifact_path": "ml/saved_models/collaborative_filtering/model.joblib"
+    }
+  },
+  "limitations": [
+    "Models are trained on clearly labelled SYNTHETIC_DEMO data (6,000 records) rather than official JoSAA/MHT-CET/MCC logs.",
+    "Admission probabilities represent historical statistical likelihoods and never guarantee seat allotment."
+  ]
+}

@@ -1,0 +1,251 @@
+student_id,full_name,email,mobile_number,date_of_birth,entrance_exam,entrance_score,entrance_rank,category,gender,home_state,preferred_state,preferred_city,preferred_branch,annual_budget,hostel_required,placement_preference,data_source
+1,Aarav Joshi,aarav.joshi1@student.edupredict.demo,+91-9811770702,2006-03-07,JEE Main,75.45,270121,OBC,Female,Uttar Pradesh,Uttar Pradesh,Pune,Electrical,200000,True,High Package,SYNTHETIC_DEMO
+2,Saanvi Pawar,saanvi.pawar2@student.edupredict.demo,+91-9891165232,2006-08-04,MHT CET,99.69,536,SC,Male,Karnataka,Gujarat,Chennai,IT,100000,True,Balanced,SYNTHETIC_DEMO
+3,Rohan Gupta,rohan.gupta3@student.edupredict.demo,+91-9828641879,2006-09-23,MHT CET,78.38,30421,SC,Female,Uttar Pradesh,Gujarat,Nagpur,IT,250000,False,High Package,SYNTHETIC_DEMO
+4,Siddharth Reddy,siddharth.reddy4@student.edupredict.demo,+91-9899032699,2007-09-04,JEE Main,94.39,61776,OPEN,Female,Tamil Nadu,Tamil Nadu,Lucknow,IT,100000,False,Balanced,SYNTHETIC_DEMO
+5,Pooja Gupta,pooja.gupta5@student.edupredict.demo,+91-9818802465,2006-10-15,MHT CET,82.54,24653,OPEN,Female,Karnataka,Karnataka,Chennai,ENTC,1800000,True,Research,SYNTHETIC_DEMO
+6,Pari Gupta,pari.gupta6@student.edupredict.demo,+91-9894554626,2006-06-13,NEET,605.9,44626,ST,Female,Telangana,Gujarat,Hyderabad,BDS,250000,False,Research,SYNTHETIC_DEMO
+7,Ayaan Joshi,ayaan.joshi7@student.edupredict.demo,+91-9873216489,2006-01-05,MHT CET,91.44,12239,EWS,Female,West Bengal,West Bengal,Hyderabad,IT,1800000,False,Core Engineering,SYNTHETIC_DEMO
+8,Pranav Nair,pranav.nair8@student.edupredict.demo,+91-9881883251,2006-02-02,MHT CET,96.61,5139,OPEN,Female,Gujarat,Telangana,Nagpur,Computer Engineering,200000,True,Core Engineering,SYNTHETIC_DEMO
+9,Riya Nair,riya.nair9@student.edupredict.demo,+91-9847629829,2006-06-26,JEE Main,79.1,229924,EWS,Male,Maharashtra,Maharashtra,Pune,Electrical,250000,True,Balanced,SYNTHETIC_DEMO
+10,Yash Joshi,yash.joshi10@student.edupredict.demo,+91-9842438964,2007-07-30,NEET,612.9,41917,EWS,Male,Telangana,Maharashtra,Chennai,MBBS,200000,False,High Package,SYNTHETIC_DEMO
+11,Diya Patil,diya.patil11@student.edupredict.demo,+91-9856103344,2006-01-24,JEE Main,92.09,87354,OBC,Male,Maharashtra,Maharashtra,Bengaluru,ECE,200000,True,High Package,SYNTHETIC_DEMO
+12,Arjun Banerjee,arjun.banerjee12@student.edupredict.demo,+91-9893274119,2006-12-05,JEE Main,94.14,64830,OPEN,Male,Karnataka,West Bengal,Mumbai,ECE,150000,False,High Package,SYNTHETIC_DEMO
+13,Krishna Verma,krishna.verma13@student.edupredict.demo,+91-9868268094,2007-11-23,JEE Main,79.58,224875,OPEN,Male,Tamil Nadu,Tamil Nadu,Nagpur,Computer Science,500000,True,Research,SYNTHETIC_DEMO
+14,Myra Singh,myra.singh14@student.edupredict.demo,+91-9855932193,2006-03-24,JEE Main,88.74,124226,OPEN,Female,Telangana,Telangana,Pune,Mechanical,1800000,True,Core Engineering,SYNTHETIC_DEMO
+15,Ananya Kulkarni,ananya.kulkarni15@student.edupredict.demo,+91-9839517099,2007-04-10,MHT CET,91.51,12060,OBC,Female,Telangana,Telangana,New Delhi,AI & DS,150000,True,Balanced,SYNTHETIC_DEMO
+16,Kiara Gupta,kiara.gupta16@student.edupredict.demo,+91-9873837669,2007-01-19,MHT CET,81.2,26387,EWS,Male,Uttar Pradesh,Telangana,Chennai,ENTC,100000,True,Balanced,SYNTHETIC_DEMO
+17,Aarav Kaur,aarav.kaur17@student.edupredict.demo,+91-9811894564,2007-08-27,MHT CET,77.94,31239,OBC,Male,West Bengal,West Bengal,Chennai,Mechanical,150000,True,Balanced,SYNTHETIC_DEMO
+18,Ayaan Sharma,ayaan.sharma18@student.edupredict.demo,+91-9819899046,2007-03-23,NEET,526.8,75674,SC,Male,Rajasthan,Rajasthan,Bengaluru,BDS,100000,False,Core Engineering,SYNTHETIC_DEMO
+19,Yash Joshi,yash.joshi19@student.edupredict.demo,+91-9823416165,2006-06-27,CUET,704.1,8268,EWS,Male,West Bengal,West Bengal,Bengaluru,B.A. Economics,1800000,True,Research,SYNTHETIC_DEMO
+20,Pari Rao,pari.rao20@student.edupredict.demo,+91-9859566249,2007-09-15,NEET,491.9,89118,SC,Female,Uttar Pradesh,Uttar Pradesh,Bengaluru,BDS,100000,True,Core Engineering,SYNTHETIC_DEMO
+21,Pooja Singh,pooja.singh21@student.edupredict.demo,+91-9860814392,2007-04-23,MHT CET,81.33,26399,OPEN,Male,Telangana,West Bengal,Mumbai,ENTC,200000,True,Research,SYNTHETIC_DEMO
+22,Rohan Nair,rohan.nair22@student.edupredict.demo,+91-9868502641,2007-09-22,MHT CET,77.11,32428,OPEN,Male,Karnataka,Karnataka,Pune,IT,500000,False,Balanced,SYNTHETIC_DEMO
+23,Vihaan Kulkarni,vihaan.kulkarni23@student.edupredict.demo,+91-9872773560,2007-09-12,MHT CET,85.12,21200,OPEN,Female,Rajasthan,Rajasthan,Mumbai,AI & DS,150000,True,High Package,SYNTHETIC_DEMO
+24,Neha Shah,neha.shah24@student.edupredict.demo,+91-9840680563,2007-09-26,MHT CET,90.24,14064,OPEN,Male,Maharashtra,West Bengal,Hyderabad,AI & DS,350000,True,Research,SYNTHETIC_DEMO
+25,Kiara Gupta,kiara.gupta25@student.edupredict.demo,+91-9828375615,2007-08-02,JEE Main,85.79,156576,OBC,Female,Delhi,Telangana,Lucknow,Computer Science,250000,False,Research,SYNTHETIC_DEMO
+26,Shruti Pawar,shruti.pawar26@student.edupredict.demo,+91-9844130969,2006-10-08,JEE Advanced,276.5,5133,OPEN,Male,Telangana,Maharashtra,New Delhi,Computer Science,150000,False,Core Engineering,SYNTHETIC_DEMO
+27,Riya Chatterjee,riya.chatterjee27@student.edupredict.demo,+91-9832830570,2007-09-01,JEE Main,75.85,265779,OPEN,Female,Tamil Nadu,Maharashtra,Lucknow,Electrical,100000,True,High Package,SYNTHETIC_DEMO
+28,Krishna Sharma,krishna.sharma28@student.edupredict.demo,+91-9871637911,2007-11-27,JEE Main,92.83,78995,OPEN,Male,Tamil Nadu,Tamil Nadu,New Delhi,ECE,1800000,False,High Package,SYNTHETIC_DEMO
+29,Vivaan Deshmukh,vivaan.deshmukh29@student.edupredict.demo,+91-9819619513,2006-02-19,NEET,670.9,19499,ST,Female,Uttar Pradesh,Uttar Pradesh,Mumbai,MBBS,150000,False,Balanced,SYNTHETIC_DEMO
+30,Vivaan Kulkarni,vivaan.kulkarni30@student.edupredict.demo,+91-9898252710,2007-07-15,JEE Main,78.96,231461,OPEN,Male,Delhi,Delhi,New Delhi,Computer Science,1800000,True,High Package,SYNTHETIC_DEMO
+31,Omkar Mehta,omkar.mehta31@student.edupredict.demo,+91-9811213005,2006-09-01,JEE Main,92.95,77895,OBC,Male,Gujarat,Gujarat,Lucknow,ECE,500000,False,High Package,SYNTHETIC_DEMO
+32,Kiara Kaur,kiara.kaur32@student.edupredict.demo,+91-9816197232,2006-02-13,JEE Main,82.6,191668,OPEN,Male,Gujarat,Gujarat,Mumbai,IT,500000,True,High Package,SYNTHETIC_DEMO
+33,Myra Sharma,myra.sharma33@student.edupredict.demo,+91-9813702335,2007-11-01,JEE Main,85.76,156796,OBC,Female,Madhya Pradesh,Madhya Pradesh,Mumbai,ECE,150000,False,High Package,SYNTHETIC_DEMO
+34,Pari Rao,pari.rao34@student.edupredict.demo,+91-9858560924,2006-09-23,MHT CET,77.73,31496,EWS,Female,Delhi,Tamil Nadu,Lucknow,IT,350000,False,Research,SYNTHETIC_DEMO
+35,Ananya Mehta,ananya.mehta35@student.edupredict.demo,+91-9841719323,2007-03-26,NEET,615.2,41113,OBC,Male,Gujarat,Gujarat,Chennai,MBBS,1800000,False,Core Engineering,SYNTHETIC_DEMO
+36,Sneha Rao,sneha.rao36@student.edupredict.demo,+91-9883001397,2006-08-13,JEE Main,78.33,238595,EWS,Female,Gujarat,West Bengal,Nagpur,Electrical,150000,False,High Package,SYNTHETIC_DEMO
+37,Reyansh Malhotra,reyansh.malhotra37@student.edupredict.demo,+91-9832263132,2006-05-24,NEET,597.0,48362,OPEN,Female,Tamil Nadu,Maharashtra,Chennai,MBBS,200000,False,Balanced,SYNTHETIC_DEMO
+38,Omkar Mehta,omkar.mehta38@student.edupredict.demo,+91-9824824346,2006-03-15,MHT CET,85.52,20664,SC,Female,Karnataka,Karnataka,Mumbai,ENTC,150000,True,Research,SYNTHETIC_DEMO
+39,Sai Iyer,sai.iyer39@student.edupredict.demo,+91-9865788698,2006-09-26,JEE Main,77.79,244532,OBC,Female,Madhya Pradesh,Karnataka,Chennai,IT,250000,False,Balanced,SYNTHETIC_DEMO
+40,Yash Sharma,yash.sharma40@student.edupredict.demo,+91-9882649868,2006-08-14,MHT CET,88.67,15999,OBC,Male,Maharashtra,Maharashtra,Chennai,IT,500000,True,Research,SYNTHETIC_DEMO
+41,Sneha Verma,sneha.verma41@student.edupredict.demo,+91-9817737798,2007-01-28,JEE Advanced,130.4,19030,OPEN,Male,Uttar Pradesh,Uttar Pradesh,Bengaluru,Computer Science,100000,False,High Package,SYNTHETIC_DEMO
+42,Saanvi Joshi,saanvi.joshi42@student.edupredict.demo,+91-9831055834,2006-10-15,JEE Main,77.03,252921,OBC,Male,Uttar Pradesh,Uttar Pradesh,Pune,Computer Science,350000,True,Balanced,SYNTHETIC_DEMO
+43,Siddharth Bhosale,siddharth.bhosale43@student.edupredict.demo,+91-9854918084,2007-11-25,NEET,698.9,8572,OBC,Female,Maharashtra,West Bengal,Lucknow,BDS,350000,False,High Package,SYNTHETIC_DEMO
+44,Ananya Verma,ananya.verma44@student.edupredict.demo,+91-9883321166,2007-02-24,CUET,539.1,22311,SC,Female,Delhi,Delhi,Nagpur,B.Com Hons,350000,True,High Package,SYNTHETIC_DEMO
+45,Aadhya Deshmukh,aadhya.deshmukh45@student.edupredict.demo,+91-9842648997,2006-04-07,JEE Main,90.67,102999,EWS,Male,Telangana,Telangana,Mumbai,ECE,350000,False,Research,SYNTHETIC_DEMO
+46,Neha Rao,neha.rao46@student.edupredict.demo,+91-9850948257,2007-09-16,JEE Main,79.41,226722,OPEN,Female,Delhi,Delhi,Mumbai,Computer Science,350000,True,High Package,SYNTHETIC_DEMO
+47,Saanvi Kaur,saanvi.kaur47@student.edupredict.demo,+91-9877053980,2006-03-20,CUET,548.3,21416,OBC,Female,Delhi,Maharashtra,Nagpur,B.A. Economics,1800000,True,High Package,SYNTHETIC_DEMO
+48,Saanvi Singh,saanvi.singh48@student.edupredict.demo,+91-9820318892,2007-04-27,NEET,637.2,32516,OBC,Female,Delhi,Karnataka,Bengaluru,MBBS,1800000,True,Research,SYNTHETIC_DEMO
+49,Siddharth Pawar,siddharth.pawar49@student.edupredict.demo,+91-9859871485,2007-06-13,NEET,528.7,74960,SC,Male,Uttar Pradesh,Tamil Nadu,Nagpur,BDS,1800000,True,High Package,SYNTHETIC_DEMO
+50,Arjun Chatterjee,arjun.chatterjee50@student.edupredict.demo,+91-9853239132,2006-12-17,NEET,711.8,3319,OPEN,Female,Rajasthan,Uttar Pradesh,Mumbai,MBBS,200000,True,Research,SYNTHETIC_DEMO
+51,Neha Chatterjee,neha.chatterjee51@student.edupredict.demo,+91-9815009362,2006-05-05,NEET,687.3,12817,OBC,Female,Uttar Pradesh,Gujarat,Hyderabad,BDS,200000,False,High Package,SYNTHETIC_DEMO
+52,Neha Gupta,neha.gupta52@student.edupredict.demo,+91-9862292810,2006-08-11,JEE Advanced,216.5,10954,SC,Male,Karnataka,Karnataka,Pune,Data Science & AI,350000,False,Research,SYNTHETIC_DEMO
+53,Nikhil Pawar,nikhil.pawar53@student.edupredict.demo,+91-9887751638,2007-07-06,MHT CET,89.56,14991,OBC,Female,Tamil Nadu,Tamil Nadu,Pune,Mechanical,500000,True,High Package,SYNTHETIC_DEMO
+54,Kiara Chatterjee,kiara.chatterjee54@student.edupredict.demo,+91-9878212439,2006-03-07,JEE Main,97.12,31867,OPEN,Male,Delhi,Delhi,Hyderabad,Mechanical,250000,True,Balanced,SYNTHETIC_DEMO
+55,Kiara Sharma,kiara.sharma55@student.edupredict.demo,+91-9834194047,2006-11-09,JEE Main,78.37,238194,OPEN,Male,Karnataka,Maharashtra,New Delhi,IT,100000,True,High Package,SYNTHETIC_DEMO
+56,Aadhya Singh,aadhya.singh56@student.edupredict.demo,+91-9883051775,2006-04-13,MHT CET,80.82,27032,OBC,Female,Tamil Nadu,Delhi,Bengaluru,ENTC,150000,False,Research,SYNTHETIC_DEMO
+57,Arjun Sharma,arjun.sharma57@student.edupredict.demo,+91-9868950875,2007-02-26,MHT CET,81.93,25505,OPEN,Male,Maharashtra,Tamil Nadu,Mumbai,Mechanical,250000,True,Research,SYNTHETIC_DEMO
+58,Aadhya Nair,aadhya.nair58@student.edupredict.demo,+91-9857184646,2006-07-17,MHT CET,94.91,7291,OBC,Male,Delhi,Delhi,Hyderabad,AI & DS,100000,False,Research,SYNTHETIC_DEMO
+59,Neha Joshi,neha.joshi59@student.edupredict.demo,+91-9834036169,2007-01-30,MHT CET,83.05,23797,ST,Male,Rajasthan,Rajasthan,Pune,IT,200000,False,Research,SYNTHETIC_DEMO
+60,Tanvi Nair,tanvi.nair60@student.edupredict.demo,+91-9842462158,2007-05-07,MHT CET,89.33,15047,OPEN,Female,Maharashtra,Uttar Pradesh,Chennai,Mechanical,500000,False,Core Engineering,SYNTHETIC_DEMO
+61,Nikhil Verma,nikhil.verma61@student.edupredict.demo,+91-9843560920,2006-04-06,JEE Main,80.8,211495,SC,Male,Gujarat,Gujarat,Pune,Mechanical,1800000,True,Research,SYNTHETIC_DEMO
+62,Arjun Nair,arjun.nair62@student.edupredict.demo,+91-9833847090,2007-06-09,JEE Main,96.29,40979,SC,Female,Maharashtra,Maharashtra,Chennai,ECE,150000,False,Core Engineering,SYNTHETIC_DEMO
+63,Ayaan Nair,ayaan.nair63@student.edupredict.demo,+91-9892180715,2006-09-18,MHT CET,84.2,22516,SC,Female,Madhya Pradesh,Madhya Pradesh,Nagpur,ENTC,150000,False,Core Engineering,SYNTHETIC_DEMO
+64,Karan Malhotra,karan.malhotra64@student.edupredict.demo,+91-9812794890,2007-04-06,MHT CET,98.41,2314,OPEN,Female,Madhya Pradesh,Madhya Pradesh,Pune,Mechanical,1800000,False,Core Engineering,SYNTHETIC_DEMO
+65,Nikhil Malhotra,nikhil.malhotra65@student.edupredict.demo,+91-9894765913,2006-01-09,JEE Main,98.21,20028,OPEN,Female,Telangana,West Bengal,Chennai,IT,200000,True,Research,SYNTHETIC_DEMO
+66,Tanvi Kulkarni,tanvi.kulkarni66@student.edupredict.demo,+91-9826723636,2007-07-17,NEET,583.8,53296,OBC,Male,Maharashtra,Maharashtra,Pune,BDS,200000,True,Balanced,SYNTHETIC_DEMO
+67,Reyansh Nair,reyansh.nair67@student.edupredict.demo,+91-9868201944,2007-03-17,CUET,714.5,7433,OBC,Female,Gujarat,Madhya Pradesh,Lucknow,B.Com Hons,250000,True,Balanced,SYNTHETIC_DEMO
+68,Siddharth Sharma,siddharth.sharma68@student.edupredict.demo,+91-9845012338,2007-09-29,NEET,679.7,15947,OBC,Male,Rajasthan,Rajasthan,Mumbai,MBBS,1800000,True,Research,SYNTHETIC_DEMO
+69,Pooja Banerjee,pooja.banerjee69@student.edupredict.demo,+91-9853727112,2006-01-01,MHT CET,84.73,21580,OBC,Male,Gujarat,Gujarat,Chennai,Computer Engineering,500000,True,Balanced,SYNTHETIC_DEMO
+70,Myra Iyer,myra.iyer70@student.edupredict.demo,+91-9837848456,2007-01-12,MHT CET,96.99,4583,OBC,Female,Uttar Pradesh,Uttar Pradesh,Nagpur,Computer Engineering,200000,False,High Package,SYNTHETIC_DEMO
+71,Rohan Reddy,rohan.reddy71@student.edupredict.demo,+91-9875024805,2006-12-18,NEET,568.9,59301,OPEN,Male,Rajasthan,Karnataka,Bengaluru,MBBS,1800000,False,High Package,SYNTHETIC_DEMO
+72,Myra Malhotra,myra.malhotra72@student.edupredict.demo,+91-9814468446,2006-05-14,JEE Main,97.31,29837,OPEN,Male,Delhi,Delhi,Nagpur,Electrical,250000,True,Balanced,SYNTHETIC_DEMO
+73,Shruti Iyer,shruti.iyer73@student.edupredict.demo,+91-9879431072,2007-10-25,JEE Main,94.58,59962,OPEN,Male,Gujarat,Karnataka,Chennai,Mechanical,1800000,True,Balanced,SYNTHETIC_DEMO
+74,Reyansh Reddy,reyansh.reddy74@student.edupredict.demo,+91-9820665796,2006-05-25,JEE Main,80.47,215218,OBC,Female,Delhi,Delhi,Nagpur,Computer Science,1800000,True,High Package,SYNTHETIC_DEMO
+75,Nikhil Iyer,nikhil.iyer75@student.edupredict.demo,+91-9871695387,2006-12-25,JEE Main,87.49,137818,OBC,Female,Uttar Pradesh,West Bengal,Pune,ECE,250000,False,Balanced,SYNTHETIC_DEMO
+76,Arjun Patil,arjun.patil76@student.edupredict.demo,+91-9847749932,2006-08-05,CUET,716.7,7145,OBC,Female,Tamil Nadu,Tamil Nadu,Chennai,Integrated M.Sc CS,500000,True,Core Engineering,SYNTHETIC_DEMO
+77,Vihaan Malhotra,vihaan.malhotra77@student.edupredict.demo,+91-9866596788,2006-04-01,MHT CET,98.88,1688,OBC,Male,Karnataka,Karnataka,Lucknow,IT,1800000,True,Balanced,SYNTHETIC_DEMO
+78,Ishaan Nair,ishaan.nair78@student.edupredict.demo,+91-9862093145,2006-09-08,NEET,581.6,54204,EWS,Female,Uttar Pradesh,Uttar Pradesh,Nagpur,MBBS,350000,False,Balanced,SYNTHETIC_DEMO
+79,Krishna Chatterjee,krishna.chatterjee79@student.edupredict.demo,+91-9848286911,2007-05-30,CUET,749.0,4501,SC,Male,Tamil Nadu,Karnataka,Nagpur,B.A. Economics,250000,False,Research,SYNTHETIC_DEMO
+80,Omkar Sharma,omkar.sharma80@student.edupredict.demo,+91-9884836134,2007-05-02,CUET,727.4,6302,OPEN,Female,Gujarat,Gujarat,New Delhi,B.Com Hons,1800000,False,Balanced,SYNTHETIC_DEMO
+81,Kiara Rao,kiara.rao81@student.edupredict.demo,+91-9820204755,2006-11-21,MHT CET,89.8,14479,SC,Male,Karnataka,Karnataka,Hyderabad,Computer Engineering,350000,True,High Package,SYNTHETIC_DEMO
+82,Rohan Patil,rohan.patil82@student.edupredict.demo,+91-9857924901,2007-06-03,JEE Main,81.89,199247,OPEN,Female,Gujarat,Gujarat,Bengaluru,IT,150000,False,Balanced,SYNTHETIC_DEMO
+83,Diya Singh,diya.singh83@student.edupredict.demo,+91-9814280427,2007-10-09,MHT CET,79.47,28864,OBC,Male,Uttar Pradesh,Gujarat,Pune,ENTC,250000,True,High Package,SYNTHETIC_DEMO
+84,Aditya Patil,aditya.patil84@student.edupredict.demo,+91-9890531581,2007-09-05,JEE Advanced,271.1,5790,OBC,Female,Gujarat,Gujarat,Nagpur,Computer Science,100000,True,Research,SYNTHETIC_DEMO
+85,Pari Gupta,pari.gupta85@student.edupredict.demo,+91-9851870422,2006-11-10,JEE Advanced,194.0,13071,OBC,Female,Gujarat,Gujarat,Mumbai,Data Science & AI,350000,False,High Package,SYNTHETIC_DEMO
+86,Krishna Banerjee,krishna.banerjee86@student.edupredict.demo,+91-9812123688,2007-01-17,JEE Advanced,186.4,13848,SC,Female,Madhya Pradesh,Rajasthan,Chennai,Mechanical,350000,False,High Package,SYNTHETIC_DEMO
+87,Pari Pawar,pari.pawar87@student.edupredict.demo,+91-9834223703,2007-08-12,MHT CET,92.81,10444,SC,Female,Karnataka,Maharashtra,Chennai,ENTC,1800000,True,Research,SYNTHETIC_DEMO
+88,Krishna Chatterjee,krishna.chatterjee88@student.edupredict.demo,+91-9844007664,2006-02-26,JEE Advanced,230.9,9640,OPEN,Male,Uttar Pradesh,Delhi,Mumbai,Data Science & AI,250000,True,Research,SYNTHETIC_DEMO
+89,Myra Iyer,myra.iyer89@student.edupredict.demo,+91-9870905716,2007-05-28,JEE Main,81.04,208861,OPEN,Female,Rajasthan,Tamil Nadu,Lucknow,IT,1800000,False,Core Engineering,SYNTHETIC_DEMO
+90,Aarav Gupta,aarav.gupta90@student.edupredict.demo,+91-9840323831,2007-06-01,MHT CET,81.51,25957,OBC,Male,Maharashtra,Uttar Pradesh,Nagpur,Computer Engineering,350000,False,Balanced,SYNTHETIC_DEMO
+91,Ishaan Chatterjee,ishaan.chatterjee91@student.edupredict.demo,+91-9877844716,2007-11-22,JEE Main,77.37,248995,OPEN,Male,Karnataka,Delhi,Nagpur,Mechanical,200000,True,Research,SYNTHETIC_DEMO
+92,Omkar Shah,omkar.shah92@student.edupredict.demo,+91-9893483529,2007-06-24,NEET,599.4,47084,SC,Female,Telangana,Telangana,New Delhi,MBBS,250000,False,Research,SYNTHETIC_DEMO
+93,Omkar Pawar,omkar.pawar93@student.edupredict.demo,+91-9820197356,2006-06-24,NEET,484.0,92345,EWS,Female,Madhya Pradesh,Madhya Pradesh,Nagpur,BDS,1800000,True,Balanced,SYNTHETIC_DEMO
+94,Kiara Rao,kiara.rao94@student.edupredict.demo,+91-9888865889,2006-08-14,JEE Advanced,137.3,18591,OPEN,Male,Karnataka,Delhi,Pune,Computer Science,150000,True,Research,SYNTHETIC_DEMO
+95,Shruti Mehta,shruti.mehta95@student.edupredict.demo,+91-9831070330,2006-04-16,MHT CET,78.15,30919,OBC,Female,Uttar Pradesh,Uttar Pradesh,Lucknow,IT,1800000,True,High Package,SYNTHETIC_DEMO
+96,Sai Deshmukh,sai.deshmukh96@student.edupredict.demo,+91-9821697884,2006-10-30,JEE Main,78.84,232877,SC,Male,Tamil Nadu,Tamil Nadu,Hyderabad,ECE,100000,False,Research,SYNTHETIC_DEMO
+97,Diya Gupta,diya.gupta97@student.edupredict.demo,+91-9817903552,2006-11-11,NEET,700.4,7818,OPEN,Female,Karnataka,Karnataka,Lucknow,MBBS,500000,True,High Package,SYNTHETIC_DEMO
+98,Tanvi Shah,tanvi.shah98@student.edupredict.demo,+91-9864596715,2007-03-19,MHT CET,88.62,16290,OPEN,Female,Telangana,Telangana,Nagpur,ENTC,100000,True,High Package,SYNTHETIC_DEMO
+99,Arjun Shah,arjun.shah99@student.edupredict.demo,+91-9817392228,2007-03-03,CUET,748.7,4523,OPEN,Male,Tamil Nadu,Tamil Nadu,Mumbai,B.Com Hons,250000,True,Balanced,SYNTHETIC_DEMO
+100,Rohan Mehta,rohan.mehta100@student.edupredict.demo,+91-9899141214,2006-09-14,JEE Advanced,119.6,20028,OPEN,Male,Madhya Pradesh,Uttar Pradesh,Chennai,Electrical,250000,True,Core Engineering,SYNTHETIC_DEMO
+101,Pranav Deshmukh,pranav.deshmukh101@student.edupredict.demo,+91-9861140825,2007-09-26,JEE Main,87.38,139166,OBC,Female,Gujarat,Gujarat,New Delhi,Computer Science,350000,True,Research,SYNTHETIC_DEMO
+102,Myra Bhosale,myra.bhosale102@student.edupredict.demo,+91-9886330033,2006-08-24,NEET,641.4,31045,OPEN,Female,Maharashtra,Maharashtra,Lucknow,MBBS,1800000,True,Balanced,SYNTHETIC_DEMO
+103,Vivaan Gupta,vivaan.gupta103@student.edupredict.demo,+91-9885008484,2006-12-14,MHT CET,75.76,34285,OBC,Male,West Bengal,Tamil Nadu,Bengaluru,IT,350000,False,High Package,SYNTHETIC_DEMO
+104,Arjun Pawar,arjun.pawar104@student.edupredict.demo,+91-9878681848,2007-10-20,MHT CET,82.32,24867,OPEN,Male,Maharashtra,Maharashtra,Chennai,Computer Engineering,1800000,False,High Package,SYNTHETIC_DEMO
+105,Ishaan Malhotra,ishaan.malhotra105@student.edupredict.demo,+91-9858132110,2006-11-04,MHT CET,94.62,7644,ST,Female,Tamil Nadu,Tamil Nadu,Lucknow,AI & DS,500000,False,High Package,SYNTHETIC_DEMO
+106,Siddharth Bhosale,siddharth.bhosale106@student.edupredict.demo,+91-9877787932,2006-12-05,MHT CET,96.59,5117,OBC,Female,Madhya Pradesh,Rajasthan,Hyderabad,Computer Engineering,100000,False,Research,SYNTHETIC_DEMO
+107,Rohan Rao,rohan.rao107@student.edupredict.demo,+91-9878271070,2007-06-07,JEE Main,78.34,238542,OBC,Female,Madhya Pradesh,Madhya Pradesh,Nagpur,Electrical,500000,True,High Package,SYNTHETIC_DEMO
+108,Reyansh Mehta,reyansh.mehta108@student.edupredict.demo,+91-9889400280,2006-01-24,JEE Main,76.3,261051,ST,Male,Uttar Pradesh,Uttar Pradesh,Hyderabad,Mechanical,250000,True,Research,SYNTHETIC_DEMO
+109,Myra Bhosale,myra.bhosale109@student.edupredict.demo,+91-9878308735,2006-01-18,MHT CET,93.68,8907,OPEN,Male,Rajasthan,Karnataka,Bengaluru,Mechanical,350000,False,Core Engineering,SYNTHETIC_DEMO
+110,Riya Verma,riya.verma110@student.edupredict.demo,+91-9826379293,2006-09-23,CUET,665.2,11545,OBC,Male,Delhi,Delhi,Nagpur,B.A. Economics,200000,False,Core Engineering,SYNTHETIC_DEMO
+111,Riya Singh,riya.singh111@student.edupredict.demo,+91-9895846292,2006-02-27,JEE Main,96.89,34605,SC,Female,Gujarat,Gujarat,Hyderabad,ECE,500000,False,Balanced,SYNTHETIC_DEMO
+112,Aarav Malhotra,aarav.malhotra112@student.edupredict.demo,+91-9865548895,2006-12-06,MHT CET,87.66,17560,OPEN,Male,Gujarat,Madhya Pradesh,New Delhi,ENTC,1800000,True,Core Engineering,SYNTHETIC_DEMO
+113,Pari Verma,pari.verma113@student.edupredict.demo,+91-9842946337,2007-01-18,JEE Advanced,289.2,3942,OPEN,Female,Madhya Pradesh,Madhya Pradesh,Nagpur,Data Science & AI,350000,False,Balanced,SYNTHETIC_DEMO
+114,Myra Shah,myra.shah114@student.edupredict.demo,+91-9884043097,2006-08-13,JEE Main,87.46,138272,OBC,Female,Gujarat,Gujarat,Bengaluru,Mechanical,200000,False,Research,SYNTHETIC_DEMO
+115,Arjun Deshmukh,arjun.deshmukh115@student.edupredict.demo,+91-9856253163,2007-12-02,MHT CET,90.78,12968,SC,Female,West Bengal,West Bengal,New Delhi,Mechanical,500000,False,Research,SYNTHETIC_DEMO
+116,Riya Banerjee,riya.banerjee116@student.edupredict.demo,+91-9880674136,2007-01-31,CUET,525.2,23542,OBC,Male,Delhi,Tamil Nadu,Chennai,Integrated M.Sc CS,200000,True,High Package,SYNTHETIC_DEMO
+117,Pooja Pawar,pooja.pawar117@student.edupredict.demo,+91-9864527181,2006-12-31,JEE Main,85.53,159361,SC,Male,Karnataka,Karnataka,Nagpur,Electrical,200000,True,Balanced,SYNTHETIC_DEMO
+118,Kiara Kaur,kiara.kaur118@student.edupredict.demo,+91-9885930260,2006-07-31,JEE Main,80.89,210599,OPEN,Male,Maharashtra,Maharashtra,Pune,Computer Science,250000,True,High Package,SYNTHETIC_DEMO
+119,Aditya Reddy,aditya.reddy119@student.edupredict.demo,+91-9826945350,2007-06-21,JEE Main,91.17,97228,OPEN,Male,Uttar Pradesh,Uttar Pradesh,Bengaluru,Mechanical,150000,False,Balanced,SYNTHETIC_DEMO
+120,Aadhya Malhotra,aadhya.malhotra120@student.edupredict.demo,+91-9821114927,2007-10-11,MHT CET,90.59,13323,ST,Male,Gujarat,Maharashtra,Bengaluru,Computer Engineering,1800000,True,Core Engineering,SYNTHETIC_DEMO
+121,Yash Iyer,yash.iyer121@student.edupredict.demo,+91-9842482142,2007-01-19,JEE Main,76.79,255499,SC,Female,Karnataka,Karnataka,Chennai,Electrical,100000,False,Research,SYNTHETIC_DEMO
+122,Krishna Nair,krishna.nair122@student.edupredict.demo,+91-9862740982,2006-02-11,JEE Main,75.39,270855,OBC,Female,Rajasthan,Rajasthan,Lucknow,IT,500000,False,Core Engineering,SYNTHETIC_DEMO
+123,Myra Joshi,myra.joshi123@student.edupredict.demo,+91-9893758691,2007-08-11,MHT CET,83.25,23575,OPEN,Male,Gujarat,Tamil Nadu,Nagpur,AI & DS,250000,True,Research,SYNTHETIC_DEMO
+124,Karan Patil,karan.patil124@student.edupredict.demo,+91-9884770388,2006-09-09,MHT CET,77.12,32233,ST,Female,Telangana,Karnataka,Lucknow,ENTC,1800000,False,Core Engineering,SYNTHETIC_DEMO
+125,Aditya Verma,aditya.verma125@student.edupredict.demo,+91-9874114803,2007-10-19,JEE Main,85.34,161390,OBC,Female,Rajasthan,Rajasthan,Chennai,Computer Science,250000,True,Balanced,SYNTHETIC_DEMO
+126,Neha Reddy,neha.reddy126@student.edupredict.demo,+91-9877762831,2006-03-08,MHT CET,94.38,8176,OBC,Female,Rajasthan,Rajasthan,Nagpur,Computer Engineering,150000,False,Research,SYNTHETIC_DEMO
+127,Vihaan Iyer,vihaan.iyer127@student.edupredict.demo,+91-9846989417,2007-09-27,JEE Main,79.1,230025,OBC,Male,Delhi,Delhi,Nagpur,Mechanical,250000,False,Balanced,SYNTHETIC_DEMO
+128,Kiara Shah,kiara.shah128@student.edupredict.demo,+91-9858539136,2006-11-30,MHT CET,94.35,8228,OPEN,Female,Maharashtra,Maharashtra,Hyderabad,ENTC,150000,False,Balanced,SYNTHETIC_DEMO
+129,Pranav Chatterjee,pranav.chatterjee129@student.edupredict.demo,+91-9888149963,2006-09-30,MHT CET,96.32,5460,SC,Male,Uttar Pradesh,Maharashtra,Lucknow,AI & DS,500000,True,Research,SYNTHETIC_DEMO
+130,Shruti Kulkarni,shruti.kulkarni130@student.edupredict.demo,+91-9816838823,2007-11-11,MHT CET,83.93,22754,OPEN,Male,West Bengal,West Bengal,Nagpur,ENTC,250000,False,Core Engineering,SYNTHETIC_DEMO
+131,Nikhil Iyer,nikhil.iyer131@student.edupredict.demo,+91-9882015813,2007-05-11,JEE Main,81.52,203639,OPEN,Female,Delhi,Tamil Nadu,Nagpur,Electrical,350000,False,Balanced,SYNTHETIC_DEMO
+132,Krishna Kulkarni,krishna.kulkarni132@student.edupredict.demo,+91-9862815737,2007-07-01,MHT CET,81.71,26000,OPEN,Female,West Bengal,West Bengal,Lucknow,IT,350000,False,Core Engineering,SYNTHETIC_DEMO
+133,Ayaan Joshi,ayaan.joshi133@student.edupredict.demo,+91-9888124517,2006-12-19,JEE Main,98.98,11417,OBC,Female,Madhya Pradesh,Madhya Pradesh,Lucknow,IT,350000,True,Balanced,SYNTHETIC_DEMO
+134,Saanvi Patil,saanvi.patil134@student.edupredict.demo,+91-9835959953,2007-02-25,MHT CET,97.27,4113,OPEN,Male,Tamil Nadu,Delhi,Bengaluru,AI & DS,100000,False,High Package,SYNTHETIC_DEMO
+135,Kiara Kulkarni,kiara.kulkarni135@student.edupredict.demo,+91-9876129080,2007-11-17,MHT CET,95.01,7232,OBC,Male,Delhi,Delhi,Bengaluru,Computer Engineering,350000,False,Research,SYNTHETIC_DEMO
+136,Sneha Reddy,sneha.reddy136@student.edupredict.demo,+91-9864012161,2006-02-07,CUET,650.3,12789,OPEN,Male,West Bengal,Telangana,Hyderabad,Integrated M.Sc CS,100000,True,High Package,SYNTHETIC_DEMO
+137,Kiara Rao,kiara.rao137@student.edupredict.demo,+91-9814733307,2007-01-28,JEE Main,75.77,266570,OBC,Female,Delhi,Delhi,Pune,Electrical,350000,False,Core Engineering,SYNTHETIC_DEMO
+138,Pari Reddy,pari.reddy138@student.edupredict.demo,+91-9859011649,2007-08-16,MHT CET,77.43,31977,SC,Male,Uttar Pradesh,Uttar Pradesh,Chennai,AI & DS,250000,True,Research,SYNTHETIC_DEMO
+139,Reyansh Shah,reyansh.shah139@student.edupredict.demo,+91-9864696305,2006-02-16,JEE Main,80.96,209804,OBC,Female,Telangana,Rajasthan,New Delhi,ECE,350000,True,Research,SYNTHETIC_DEMO
+140,Nikhil Deshmukh,nikhil.deshmukh140@student.edupredict.demo,+91-9810979970,2006-03-18,CUET,566.8,19920,OPEN,Male,Delhi,Rajasthan,Lucknow,B.Sc Computer Science,150000,False,Research,SYNTHETIC_DEMO
+141,Tanvi Singh,tanvi.singh141@student.edupredict.demo,+91-9886205634,2007-02-28,JEE Main,96.11,42925,OBC,Male,Telangana,Telangana,Bengaluru,Mechanical,100000,True,High Package,SYNTHETIC_DEMO
+142,Pranav Patil,pranav.patil142@student.edupredict.demo,+91-9858956912,2007-07-29,CUET,695.3,8967,SC,Female,Telangana,Gujarat,Pune,B.A. Economics,1800000,False,Core Engineering,SYNTHETIC_DEMO
+143,Pranav Shah,pranav.shah143@student.edupredict.demo,+91-9828990527,2007-06-03,MHT CET,93.09,9995,ST,Female,Tamil Nadu,Delhi,Chennai,Mechanical,100000,True,Core Engineering,SYNTHETIC_DEMO
+144,Pranav Joshi,pranav.joshi144@student.edupredict.demo,+91-9898271620,2006-06-20,CUET,731.1,5908,OPEN,Male,Delhi,Delhi,Chennai,B.Com Hons,100000,False,Core Engineering,SYNTHETIC_DEMO
+145,Neha Reddy,neha.reddy145@student.edupredict.demo,+91-9845447698,2007-10-07,NEET,679.4,16045,OBC,Female,Telangana,Telangana,Nagpur,MBBS,150000,False,Research,SYNTHETIC_DEMO
+146,Krishna Iyer,krishna.iyer146@student.edupredict.demo,+91-9821452539,2006-08-07,CUET,531.7,22839,OPEN,Female,Madhya Pradesh,Telangana,Hyderabad,B.Com Hons,500000,False,Core Engineering,SYNTHETIC_DEMO
+147,Vivaan Gupta,vivaan.gupta147@student.edupredict.demo,+91-9869667720,2007-03-16,JEE Main,91.07,98526,OBC,Male,Delhi,Karnataka,Bengaluru,Electrical,100000,False,Balanced,SYNTHETIC_DEMO
+148,Pranav Joshi,pranav.joshi148@student.edupredict.demo,+91-9842606058,2006-11-28,MHT CET,98.46,2309,OPEN,Male,Madhya Pradesh,Madhya Pradesh,Mumbai,Computer Engineering,150000,False,Core Engineering,SYNTHETIC_DEMO
+149,Riya Gupta,riya.gupta149@student.edupredict.demo,+91-9863001598,2006-10-26,CUET,503.3,25229,OBC,Female,Madhya Pradesh,Madhya Pradesh,Pune,B.Com Hons,250000,False,Balanced,SYNTHETIC_DEMO
+150,Vihaan Malhotra,vihaan.malhotra150@student.edupredict.demo,+91-9874851704,2007-03-08,MHT CET,86.53,18951,OBC,Male,Rajasthan,Rajasthan,Chennai,IT,100000,False,Core Engineering,SYNTHETIC_DEMO
+151,Vivaan Iyer,vivaan.iyer151@student.edupredict.demo,+91-9850239060,2006-04-16,JEE Main,95.97,44552,OBC,Male,Madhya Pradesh,Madhya Pradesh,Pune,ECE,1800000,True,Balanced,SYNTHETIC_DEMO
+152,Shruti Iyer,shruti.iyer152@student.edupredict.demo,+91-9850065416,2006-04-22,JEE Main,94.74,58011,OBC,Male,Rajasthan,Rajasthan,Chennai,Computer Science,200000,True,High Package,SYNTHETIC_DEMO
+153,Saanvi Nair,saanvi.nair153@student.edupredict.demo,+91-9850046248,2006-05-14,NEET,607.7,44095,OPEN,Male,West Bengal,Karnataka,Lucknow,MBBS,100000,True,Research,SYNTHETIC_DEMO
+154,Riya Bhosale,riya.bhosale154@student.edupredict.demo,+91-9872350425,2006-01-12,MHT CET,84.85,21508,OBC,Male,Uttar Pradesh,Uttar Pradesh,Mumbai,ENTC,150000,True,Core Engineering,SYNTHETIC_DEMO
+155,Rohan Mehta,rohan.mehta155@student.edupredict.demo,+91-9810462685,2006-05-24,JEE Advanced,264.0,6454,OPEN,Female,Uttar Pradesh,Uttar Pradesh,Pune,Data Science & AI,200000,False,High Package,SYNTHETIC_DEMO
+156,Arjun Pawar,arjun.pawar156@student.edupredict.demo,+91-9877576689,2006-11-02,MHT CET,94.16,8384,OPEN,Male,Madhya Pradesh,Madhya Pradesh,Pune,AI & DS,200000,False,Core Engineering,SYNTHETIC_DEMO
+157,Omkar Reddy,omkar.reddy157@student.edupredict.demo,+91-9839215462,2006-12-20,NEET,586.2,52364,OPEN,Male,Tamil Nadu,Tamil Nadu,Mumbai,BDS,100000,True,Core Engineering,SYNTHETIC_DEMO
+158,Yash Malhotra,yash.malhotra158@student.edupredict.demo,+91-9895199533,2007-08-20,MHT CET,77.15,32178,SC,Male,Telangana,Telangana,Hyderabad,ENTC,1800000,False,High Package,SYNTHETIC_DEMO
+159,Myra Chatterjee,myra.chatterjee159@student.edupredict.demo,+91-9865137382,2007-05-28,MHT CET,87.05,18163,OBC,Male,Karnataka,Karnataka,Bengaluru,Computer Engineering,150000,False,Balanced,SYNTHETIC_DEMO
+160,Aarav Reddy,aarav.reddy160@student.edupredict.demo,+91-9889268540,2006-11-25,MHT CET,84.73,21673,OPEN,Female,Karnataka,Madhya Pradesh,Chennai,Mechanical,200000,True,Balanced,SYNTHETIC_DEMO
+161,Nikhil Mehta,nikhil.mehta161@student.edupredict.demo,+91-9847556176,2006-08-18,JEE Main,96.47,39073,OPEN,Female,Maharashtra,Maharashtra,Hyderabad,Computer Science,500000,False,Core Engineering,SYNTHETIC_DEMO
+162,Vivaan Singh,vivaan.singh162@student.edupredict.demo,+91-9877091759,2006-09-28,MHT CET,81.55,26065,EWS,Female,West Bengal,West Bengal,Mumbai,Computer Engineering,200000,False,High Package,SYNTHETIC_DEMO
+163,Sneha Iyer,sneha.iyer163@student.edupredict.demo,+91-9856229746,2007-02-01,JEE Advanced,306.5,2353,OPEN,Female,Delhi,Delhi,Bengaluru,Electrical,250000,True,Balanced,SYNTHETIC_DEMO
+164,Tanvi Bhosale,tanvi.bhosale164@student.edupredict.demo,+91-9825752733,2006-04-18,NEET,557.1,63836,OPEN,Female,Tamil Nadu,Gujarat,Lucknow,BDS,200000,False,Research,SYNTHETIC_DEMO
+165,Ishaan Rao,ishaan.rao165@student.edupredict.demo,+91-9832336433,2007-02-01,JEE Main,86.44,149442,OBC,Male,Rajasthan,Uttar Pradesh,Bengaluru,Mechanical,200000,False,High Package,SYNTHETIC_DEMO
+166,Nikhil Gupta,nikhil.gupta166@student.edupredict.demo,+91-9856825183,2007-03-03,JEE Main,90.1,109052,OPEN,Female,Gujarat,Gujarat,Chennai,Mechanical,500000,True,Balanced,SYNTHETIC_DEMO
+167,Aditya Gupta,aditya.gupta167@student.edupredict.demo,+91-9869439569,2007-03-28,JEE Main,98.1,21200,ST,Female,West Bengal,West Bengal,Nagpur,Electrical,100000,True,Balanced,SYNTHETIC_DEMO
+168,Arjun Mehta,arjun.mehta168@student.edupredict.demo,+91-9821462057,2006-02-26,MHT CET,86.62,18845,EWS,Male,West Bengal,West Bengal,Nagpur,Computer Engineering,150000,False,Core Engineering,SYNTHETIC_DEMO
+169,Sai Patil,sai.patil169@student.edupredict.demo,+91-9832006802,2006-08-26,JEE Main,98.98,11573,OPEN,Male,Uttar Pradesh,Uttar Pradesh,Pune,ECE,150000,True,Research,SYNTHETIC_DEMO
+170,Krishna Mehta,krishna.mehta170@student.edupredict.demo,+91-9885967070,2006-09-22,MHT CET,84.95,21451,SC,Male,Maharashtra,Gujarat,Chennai,Mechanical,200000,True,Core Engineering,SYNTHETIC_DEMO
+171,Ananya Banerjee,ananya.banerjee171@student.edupredict.demo,+91-9828326110,2007-06-02,JEE Main,84.72,168171,OPEN,Female,Rajasthan,Rajasthan,Pune,Computer Science,1800000,False,Research,SYNTHETIC_DEMO
+172,Krishna Kaur,krishna.kaur172@student.edupredict.demo,+91-9855720290,2006-09-09,NEET,604.5,45202,OPEN,Male,Madhya Pradesh,Madhya Pradesh,Bengaluru,MBBS,200000,False,Research,SYNTHETIC_DEMO
+173,Omkar Joshi,omkar.joshi173@student.edupredict.demo,+91-9850625464,2006-05-16,JEE Main,75.16,273386,OPEN,Male,West Bengal,West Bengal,Lucknow,Mechanical,1800000,False,Balanced,SYNTHETIC_DEMO
+174,Riya Mehta,riya.mehta174@student.edupredict.demo,+91-9826420638,2006-09-13,MHT CET,79.47,28879,ST,Female,Rajasthan,Uttar Pradesh,Pune,Computer Engineering,350000,False,Balanced,SYNTHETIC_DEMO
+175,Aadhya Gupta,aadhya.gupta175@student.edupredict.demo,+91-9873347457,2007-08-03,CUET,724.9,6562,OBC,Female,Uttar Pradesh,Uttar Pradesh,New Delhi,Integrated M.Sc CS,150000,True,Research,SYNTHETIC_DEMO
+176,Pooja Verma,pooja.verma176@student.edupredict.demo,+91-9825180063,2007-05-01,NEET,607.3,44172,EWS,Female,Uttar Pradesh,Uttar Pradesh,Bengaluru,BDS,100000,False,High Package,SYNTHETIC_DEMO
+177,Ayaan Gupta,ayaan.gupta177@student.edupredict.demo,+91-9812601963,2006-11-28,NEET,601.1,46639,OPEN,Male,Maharashtra,Maharashtra,New Delhi,BDS,200000,False,High Package,SYNTHETIC_DEMO
+178,Arjun Sharma,arjun.sharma178@student.edupredict.demo,+91-9875645672,2007-01-05,MHT CET,78.95,29849,OPEN,Female,Maharashtra,Maharashtra,Mumbai,AI & DS,200000,False,Core Engineering,SYNTHETIC_DEMO
+179,Pranav Deshmukh,pranav.deshmukh179@student.edupredict.demo,+91-9872608212,2006-11-24,MHT CET,97.02,4399,OBC,Male,Gujarat,Gujarat,Mumbai,ENTC,150000,False,Balanced,SYNTHETIC_DEMO
+180,Krishna Nair,krishna.nair180@student.edupredict.demo,+91-9881746594,2006-12-16,MHT CET,76.26,33624,OPEN,Male,Gujarat,Gujarat,Hyderabad,Computer Engineering,350000,False,Balanced,SYNTHETIC_DEMO
+181,Arjun Singh,arjun.singh181@student.edupredict.demo,+91-9821801031,2006-09-23,JEE Advanced,145.4,17820,OPEN,Male,Maharashtra,Maharashtra,Hyderabad,Electrical,250000,False,High Package,SYNTHETIC_DEMO
+182,Krishna Malhotra,krishna.malhotra182@student.edupredict.demo,+91-9858987133,2006-02-15,MHT CET,92.45,10906,SC,Female,West Bengal,West Bengal,Lucknow,Mechanical,1800000,False,Core Engineering,SYNTHETIC_DEMO
+183,Aarav Pawar,aarav.pawar183@student.edupredict.demo,+91-9885477483,2006-06-08,MHT CET,76.83,32524,OBC,Female,Maharashtra,Maharashtra,New Delhi,IT,150000,True,Balanced,SYNTHETIC_DEMO
+184,Neha Sharma,neha.sharma184@student.edupredict.demo,+91-9877849862,2006-06-15,NEET,609.2,43322,OBC,Male,West Bengal,West Bengal,Nagpur,BDS,200000,True,High Package,SYNTHETIC_DEMO
+185,Aadhya Gupta,aadhya.gupta185@student.edupredict.demo,+91-9872632102,2006-12-09,NEET,626.3,36595,SC,Female,Tamil Nadu,Maharashtra,Bengaluru,MBBS,1800000,False,Core Engineering,SYNTHETIC_DEMO
+186,Ishaan Malhotra,ishaan.malhotra186@student.edupredict.demo,+91-9827486697,2006-12-21,NEET,670.1,19768,OBC,Male,Gujarat,Gujarat,Mumbai,MBBS,200000,False,Balanced,SYNTHETIC_DEMO
+187,Ayaan Shah,ayaan.shah187@student.edupredict.demo,+91-9895276090,2006-11-10,JEE Advanced,196.8,12750,OPEN,Female,Tamil Nadu,Tamil Nadu,Bengaluru,Data Science & AI,350000,False,Core Engineering,SYNTHETIC_DEMO
+188,Tanvi Mehta,tanvi.mehta188@student.edupredict.demo,+91-9879595566,2007-11-24,MHT CET,77.74,31391,OBC,Male,Tamil Nadu,Tamil Nadu,Pune,IT,200000,True,Research,SYNTHETIC_DEMO
+189,Arjun Iyer,arjun.iyer189@student.edupredict.demo,+91-9848531288,2006-01-10,JEE Main,96.43,39314,OBC,Female,Maharashtra,Rajasthan,Nagpur,Electrical,150000,False,Balanced,SYNTHETIC_DEMO
+190,Arjun Iyer,arjun.iyer190@student.edupredict.demo,+91-9845124652,2007-09-01,NEET,568.1,59605,OPEN,Male,Uttar Pradesh,Uttar Pradesh,Hyderabad,BDS,1800000,True,High Package,SYNTHETIC_DEMO
+191,Tanvi Deshmukh,tanvi.deshmukh191@student.edupredict.demo,+91-9872647598,2006-09-05,JEE Advanced,156.4,16532,OPEN,Male,Delhi,Uttar Pradesh,Lucknow,Electrical,1800000,True,Balanced,SYNTHETIC_DEMO
+192,Ishaan Deshmukh,ishaan.deshmukh192@student.edupredict.demo,+91-9811711039,2006-01-12,MHT CET,98.81,1853,OBC,Female,Gujarat,Gujarat,New Delhi,Mechanical,1800000,True,Core Engineering,SYNTHETIC_DEMO
+193,Ananya Pawar,ananya.pawar193@student.edupredict.demo,+91-9887203186,2007-07-06,JEE Main,93.28,74168,OBC,Female,Tamil Nadu,Tamil Nadu,Chennai,Electrical,500000,False,Balanced,SYNTHETIC_DEMO
+194,Pooja Deshmukh,pooja.deshmukh194@student.edupredict.demo,+91-9867884912,2006-06-17,CUET,572.3,19516,SC,Female,Maharashtra,Uttar Pradesh,Hyderabad,Integrated M.Sc CS,200000,True,High Package,SYNTHETIC_DEMO
+195,Karan Gupta,karan.gupta195@student.edupredict.demo,+91-9868025539,2006-11-04,MHT CET,88.96,15770,ST,Female,Maharashtra,Maharashtra,Mumbai,ENTC,200000,True,Balanced,SYNTHETIC_DEMO
+196,Pari Chatterjee,pari.chatterjee196@student.edupredict.demo,+91-9817046093,2006-10-18,MHT CET,93.29,9579,OPEN,Male,Telangana,Telangana,Mumbai,AI & DS,350000,False,Core Engineering,SYNTHETIC_DEMO
+197,Karan Patil,karan.patil197@student.edupredict.demo,+91-9893479777,2006-07-21,JEE Advanced,193.0,13211,OPEN,Male,Tamil Nadu,Karnataka,Chennai,Computer Science,200000,False,Core Engineering,SYNTHETIC_DEMO
+198,Karan Bhosale,karan.bhosale198@student.edupredict.demo,+91-9872922595,2007-07-26,NEET,661.5,23177,OBC,Female,Telangana,Telangana,Lucknow,MBBS,150000,True,Core Engineering,SYNTHETIC_DEMO
+199,Ayaan Sharma,ayaan.sharma199@student.edupredict.demo,+91-9816774455,2006-07-05,CUET,567.4,19868,EWS,Female,Karnataka,Karnataka,Bengaluru,B.Com Hons,1800000,True,Core Engineering,SYNTHETIC_DEMO
+200,Ishaan Chatterjee,ishaan.chatterjee200@student.edupredict.demo,+91-9871557118,2006-06-11,CUET,506.3,25119,OPEN,Male,Madhya Pradesh,Madhya Pradesh,Nagpur,B.Com Hons,200000,True,Balanced,SYNTHETIC_DEMO
+201,Vivaan Joshi,vivaan.joshi201@student.edupredict.demo,+91-9822049318,2007-01-10,MHT CET,78.28,30477,EWS,Female,Maharashtra,Maharashtra,Lucknow,Computer Engineering,1800000,False,High Package,SYNTHETIC_DEMO
+202,Krishna Joshi,krishna.joshi202@student.edupredict.demo,+91-9851010015,2006-03-14,MHT CET,91.06,12886,OPEN,Male,Tamil Nadu,Gujarat,Nagpur,ENTC,1800000,True,Core Engineering,SYNTHETIC_DEMO
+203,Ananya Singh,ananya.singh203@student.edupredict.demo,+91-9822231678,2006-09-13,JEE Main,95.15,53617,SC,Female,Madhya Pradesh,Madhya Pradesh,Pune,IT,500000,True,Research,SYNTHETIC_DEMO
+204,Tanvi Nair,tanvi.nair204@student.edupredict.demo,+91-9876734716,2006-11-18,CUET,782.5,1654,OPEN,Male,West Bengal,West Bengal,Chennai,Integrated M.Sc CS,1800000,True,Core Engineering,SYNTHETIC_DEMO
+205,Pari Joshi,pari.joshi205@student.edupredict.demo,+91-9865098703,2006-05-18,CUET,618.8,15416,ST,Male,Gujarat,Gujarat,Nagpur,Integrated M.Sc CS,150000,False,Core Engineering,SYNTHETIC_DEMO
+206,Aarav Sharma,aarav.sharma206@student.edupredict.demo,+91-9817346401,2006-11-18,JEE Main,98.3,18880,OBC,Female,Maharashtra,Maharashtra,Nagpur,Electrical,350000,False,Balanced,SYNTHETIC_DEMO
+207,Omkar Deshmukh,omkar.deshmukh207@student.edupredict.demo,+91-9877804968,2006-02-13,MHT CET,92.01,11559,SC,Male,Gujarat,Gujarat,Mumbai,Computer Engineering,100000,False,Balanced,SYNTHETIC_DEMO
+208,Karan Kulkarni,karan.kulkarni208@student.edupredict.demo,+91-9878913320,2007-06-22,NEET,647.3,28670,OBC,Male,Uttar Pradesh,Uttar Pradesh,Hyderabad,MBBS,200000,False,High Package,SYNTHETIC_DEMO
+209,Saanvi Singh,saanvi.singh209@student.edupredict.demo,+91-9821891017,2007-06-25,JEE Main,77.82,244260,SC,Female,West Bengal,Telangana,Chennai,Mechanical,100000,False,High Package,SYNTHETIC_DEMO
+210,Pranav Bhosale,pranav.bhosale210@student.edupredict.demo,+91-9874241027,2006-06-30,JEE Main,99.63,4375,OBC,Male,Madhya Pradesh,Gujarat,Lucknow,ECE,500000,False,Core Engineering,SYNTHETIC_DEMO
+211,Neha Sharma,neha.sharma211@student.edupredict.demo,+91-9894862329,2006-07-17,JEE Advanced,306.5,2299,OBC,Female,Tamil Nadu,Tamil Nadu,Chennai,Mechanical,100000,False,Core Engineering,SYNTHETIC_DEMO
+212,Karan Sharma,karan.sharma212@student.edupredict.demo,+91-9879850779,2007-09-05,CUET,564.4,20138,OBC,Female,Rajasthan,Rajasthan,Mumbai,B.Sc Computer Science,200000,False,Core Engineering,SYNTHETIC_DEMO
+213,Aadhya Banerjee,aadhya.banerjee213@student.edupredict.demo,+91-9868355386,2007-01-24,NEET,533.0,73186,OBC,Female,Tamil Nadu,Tamil Nadu,Lucknow,BDS,100000,False,Balanced,SYNTHETIC_DEMO
+214,Omkar Kulkarni,omkar.kulkarni214@student.edupredict.demo,+91-9891553392,2007-01-10,MHT CET,82.55,24670,SC,Male,Maharashtra,Maharashtra,Bengaluru,IT,1800000,True,High Package,SYNTHETIC_DEMO
+215,Yash Banerjee,yash.banerjee215@student.edupredict.demo,+91-9881035534,2006-12-21,MHT CET,98.11,2674,OBC,Male,Maharashtra,Maharashtra,Hyderabad,AI & DS,500000,False,Balanced,SYNTHETIC_DEMO
+216,Pooja Singh,pooja.singh216@student.edupredict.demo,+91-9824531132,2007-08-30,MHT CET,79.96,28269,SC,Female,West Bengal,West Bengal,Mumbai,ENTC,200000,False,Core Engineering,SYNTHETIC_DEMO
+217,Aarav Kulkarni,aarav.kulkarni217@student.edupredict.demo,+91-9855233421,2006-11-25,MHT CET,91.49,12004,OPEN,Male,Telangana,Tamil Nadu,Nagpur,ENTC,350000,True,High Package,SYNTHETIC_DEMO
+218,Pranav Bhosale,pranav.bhosale218@student.edupredict.demo,+91-9894704459,2007-04-15,JEE Main,88.65,124975,OPEN,Female,Rajasthan,Gujarat,New Delhi,IT,250000,True,Balanced,SYNTHETIC_DEMO
+219,Reyansh Sharma,reyansh.sharma219@student.edupredict.demo,+91-9817977764,2006-01-29,MHT CET,94.68,7611,OPEN,Male,Karnataka,Karnataka,Bengaluru,IT,200000,True,Research,SYNTHETIC_DEMO
+220,Tanvi Singh,tanvi.singh220@student.edupredict.demo,+91-9886254307,2007-08-03,CUET,642.6,13570,EWS,Female,Tamil Nadu,Tamil Nadu,Nagpur,B.Sc Computer Science,250000,False,Core Engineering,SYNTHETIC_DEMO
+221,Pari Pawar,pari.pawar221@student.edupredict.demo,+91-9831040273,2006-05-29,JEE Main,79.83,221941,OPEN,Female,Madhya Pradesh,Gujarat,Nagpur,Electrical,100000,True,Core Engineering,SYNTHETIC_DEMO
+222,Arjun Singh,arjun.singh222@student.edupredict.demo,+91-9872827018,2007-04-08,MHT CET,80.57,27368,ST,Male,Maharashtra,Maharashtra,New Delhi,ENTC,100000,False,High Package,SYNTHETIC_DEMO
+223,Neha Nair,neha.nair223@student.edupredict.demo,+91-9811606904,2006-12-11,MHT CET,87.81,17407,OPEN,Female,Uttar Pradesh,Madhya Pradesh,Chennai,Computer Engineering,500000,True,Core Engineering,SYNTHETIC_DEMO
+224,Reyansh Bhosale,reyansh.bhosale224@student.edupredict.demo,+91-9892438053,2006-02-04,MHT CET,88.07,16872,OBC,Female,Tamil Nadu,Tamil Nadu,Hyderabad,AI & DS,100000,False,Core Engineering,SYNTHETIC_DEMO
+225,Myra Mehta,myra.mehta225@student.edupredict.demo,+91-9811988189,2006-05-29,JEE Main,95.56,49003,OPEN,Female,Tamil Nadu,Tamil Nadu,New Delhi,IT,350000,False,Core Engineering,SYNTHETIC_DEMO
+226,Karan Deshmukh,karan.deshmukh226@student.edupredict.demo,+91-9815577065,2006-08-20,MHT CET,86.44,19240,EWS,Male,Delhi,Delhi,Pune,IT,250000,False,High Package,SYNTHETIC_DEMO
+227,Yash Nair,yash.nair227@student.edupredict.demo,+91-9861436901,2006-03-29,NEET,616.2,40618,OPEN,Female,Rajasthan,Rajasthan,Mumbai,MBBS,1800000,True,Core Engineering,SYNTHETIC_DEMO
+228,Karan Reddy,karan.reddy228@student.edupredict.demo,+91-9850771829,2007-05-13,NEET,561.6,62121,OPEN,Male,Rajasthan,Rajasthan,Bengaluru,MBBS,100000,True,Research,SYNTHETIC_DEMO
+229,Aditya Nair,aditya.nair229@student.edupredict.demo,+91-9885479078,2007-10-11,MHT CET,93.74,9048,OPEN,Male,Delhi,Delhi,Nagpur,Computer Engineering,500000,True,Core Engineering,SYNTHETIC_DEMO
+230,Ananya Kulkarni,ananya.kulkarni230@student.edupredict.demo,+91-9815174414,2007-05-30,JEE Main,89.56,114860,OPEN,Male,Tamil Nadu,Tamil Nadu,Bengaluru,Computer Science,1800000,False,Balanced,SYNTHETIC_DEMO
+231,Vihaan Iyer,vihaan.iyer231@student.edupredict.demo,+91-9836566053,2006-04-18,JEE Main,87.48,138008,OPEN,Female,Karnataka,Karnataka,Chennai,IT,200000,False,Core Engineering,SYNTHETIC_DEMO
+232,Nikhil Joshi,nikhil.joshi232@student.edupredict.demo,+91-9817335354,2007-04-11,JEE Main,91.4,94860,SC,Male,Rajasthan,Rajasthan,Hyderabad,ECE,1800000,False,Research,SYNTHETIC_DEMO
+233,Krishna Pawar,krishna.pawar233@student.edupredict.demo,+91-9840825851,2006-09-10,JEE Main,90.21,107978,OBC,Male,West Bengal,West Bengal,Chennai,Mechanical,200000,True,Core Engineering,SYNTHETIC_DEMO
+234,Neha Mehta,neha.mehta234@student.edupredict.demo,+91-9867260946,2007-04-07,CUET,520.5,23865,OPEN,Male,Maharashtra,Maharashtra,Pune,B.Sc Computer Science,250000,False,Core Engineering,SYNTHETIC_DEMO
+235,Aditya Patil,aditya.patil235@student.edupredict.demo,+91-9864627111,2006-04-07,MHT CET,99.71,734,OPEN,Male,Gujarat,Tamil Nadu,Chennai,Computer Engineering,250000,False,High Package,SYNTHETIC_DEMO
+236,Vivaan Nair,vivaan.nair236@student.edupredict.demo,+91-9885353945,2007-01-23,JEE Main,98.57,15954,SC,Female,West Bengal,West Bengal,Bengaluru,Mechanical,100000,False,High Package,SYNTHETIC_DEMO
+237,Omkar Singh,omkar.singh237@student.edupredict.demo,+91-9819638979,2007-04-01,JEE Main,77.64,246007,OBC,Male,West Bengal,Maharashtra,Lucknow,IT,350000,False,Core Engineering,SYNTHETIC_DEMO
+238,Pooja Gupta,pooja.gupta238@student.edupredict.demo,+91-9819916592,2007-03-29,NEET,696.1,9557,OPEN,Female,Madhya Pradesh,Madhya Pradesh,Pune,MBBS,200000,True,Core Engineering,SYNTHETIC_DEMO
+239,Yash Deshmukh,yash.deshmukh239@student.edupredict.demo,+91-9870094499,2006-10-14,MHT CET,82.28,25010,OPEN,Male,Telangana,Gujarat,Bengaluru,Mechanical,500000,False,Research,SYNTHETIC_DEMO
+240,Diya Verma,diya.verma240@student.edupredict.demo,+91-9858344299,2006-09-07,MHT CET,99.44,1049,EWS,Male,Maharashtra,Karnataka,Bengaluru,Mechanical,500000,True,Balanced,SYNTHETIC_DEMO
+241,Rohan Mehta,rohan.mehta241@student.edupredict.demo,+91-9874105410,2007-10-26,CUET,562.2,20320,SC,Male,Delhi,Rajasthan,Mumbai,Integrated M.Sc CS,150000,False,Balanced,SYNTHETIC_DEMO
+242,Siddharth Joshi,siddharth.joshi242@student.edupredict.demo,+91-9885183066,2006-12-24,MHT CET,87.28,18198,ST,Female,Uttar Pradesh,Karnataka,Nagpur,IT,1800000,True,Balanced,SYNTHETIC_DEMO
+243,Pranav Mehta,pranav.mehta243@student.edupredict.demo,+91-9846705807,2007-08-14,JEE Main,91.46,94093,OPEN,Male,Delhi,Karnataka,Lucknow,Mechanical,250000,False,High Package,SYNTHETIC_DEMO
+244,Aadhya Sharma,aadhya.sharma244@student.edupredict.demo,+91-9872076710,2007-09-15,MHT CET,88.87,15652,OPEN,Male,West Bengal,Telangana,Chennai,IT,200000,True,Balanced,SYNTHETIC_DEMO
+245,Siddharth Bhosale,siddharth.bhosale245@student.edupredict.demo,+91-9863773543,2006-08-02,JEE Main,79.66,223949,SC,Female,Tamil Nadu,Tamil Nadu,Pune,Computer Science,200000,False,Research,SYNTHETIC_DEMO
+246,Myra Sharma,myra.sharma246@student.edupredict.demo,+91-9827759726,2007-05-02,NEET,525.8,76115,OBC,Male,Karnataka,Karnataka,Chennai,BDS,500000,True,Research,SYNTHETIC_DEMO
+247,Ananya Joshi,ananya.joshi247@student.edupredict.demo,+91-9833304838,2007-02-03,JEE Main,96.14,42507,EWS,Male,Telangana,Telangana,Pune,Computer Science,1800000,True,High Package,SYNTHETIC_DEMO
+248,Aditya Reddy,aditya.reddy248@student.edupredict.demo,+91-9844617842,2006-09-16,JEE Main,85.3,162019,EWS,Male,West Bengal,West Bengal,New Delhi,Computer Science,1800000,True,High Package,SYNTHETIC_DEMO
+249,Vivaan Malhotra,vivaan.malhotra249@student.edupredict.demo,+91-9886901486,2007-10-02,JEE Main,91.25,96368,OPEN,Female,Madhya Pradesh,Gujarat,Lucknow,ECE,150000,True,High Package,SYNTHETIC_DEMO
+250,Vivaan Nair,vivaan.nair250@student.edupredict.demo,+91-9894306133,2007-02-27,JEE Main,88.12,130951,ST,Female,West Bengal,Karnataka,Nagpur,Electrical,100000,True,Core Engineering,SYNTHETIC_DEMO

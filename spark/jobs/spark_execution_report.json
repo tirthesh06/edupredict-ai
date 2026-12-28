@@ -1,0 +1,254 @@
+{
+  "overall_status": "COMPLETED",
+  "executed_at_utc": "2026-12-28T02:52:53.999822+00:00",
+  "spark_version": "3.5.4",
+  "pyspark_version": "3.5.4",
+  "python_version": "3.13.3",
+  "java_home": "D:\\tools\\java17\\jdk-17.0.21.1+2",
+  "records_processed": 42442,
+  "colleges_total": 3697,
+  "cutoffs_total": 38745,
+  "official_cutoffs_total": 26820,
+  "states_with_official_colleges": 32,
+  "maharashtra_cities_districts": 96,
+  "college_status_breakdown": [
+    {
+      "verification_status": "OFFICIAL_BUT_PARTIAL",
+      "college_count": 3650
+    },
+    {
+      "verification_status": "SYNTHETIC_DEMO",
+      "college_count": 47
+    }
+  ],
+  "top_10_states": [
+    {
+      "state": "Maharashtra",
+      "official_colleges": 1604,
+      "nirf_ranked": 49
+    },
+    {
+      "state": "Tamil Nadu",
+      "official_colleges": 509,
+      "nirf_ranked": 90
+    },
+    {
+      "state": "Andhra Pradesh",
+      "official_colleges": 296,
+      "nirf_ranked": 20
+    },
+    {
+      "state": "Telangana",
+      "official_colleges": 212,
+      "nirf_ranked": 19
+    },
+    {
+      "state": "Karnataka",
+      "official_colleges": 185,
+      "nirf_ranked": 51
+    },
+    {
+      "state": "Kerala",
+      "official_colleges": 109,
+      "nirf_ranked": 32
+    },
+    {
+      "state": "Uttar Pradesh",
+      "official_colleges": 79,
+      "nirf_ranked": 30
+    },
+    {
+      "state": "Madhya Pradesh",
+      "official_colleges": 73,
+      "nirf_ranked": 8
+    },
+    {
+      "state": "West Bengal",
+      "official_colleges": 63,
+      "nirf_ranked": 26
+    },
+    {
+      "state": "Delhi",
+      "official_colleges": 63,
+      "nirf_ranked": 54
+    }
+  ],
+  "top_10_mh_districts": [
+    {
+      "district_or_city": "Maharashtra",
+      "college_count": 881
+    },
+    {
+      "district_or_city": "Pune",
+      "college_count": 149
+    },
+    {
+      "district_or_city": "Mumbai",
+      "college_count": 144
+    },
+    {
+      "district_or_city": "Nagpur",
+      "college_count": 75
+    },
+    {
+      "district_or_city": "Nashik",
+      "college_count": 31
+    },
+    {
+      "district_or_city": "Kolhapur",
+      "college_count": 21
+    },
+    {
+      "district_or_city": "Solapur",
+      "college_count": 14
+    },
+    {
+      "district_or_city": "Aurangabad",
+      "college_count": 13
+    },
+    {
+      "district_or_city": "Ahmednagar",
+      "college_count": 13
+    },
+    {
+      "district_or_city": "Satara",
+      "college_count": 12
+    }
+  ],
+  "year_exam_breakdown": [
+    {
+      "academic_year": 2025,
+      "entrance_exam": "MAH-MBA/MMS CET",
+      "cutoff_count": 4166,
+      "avg_closing_rank": 31327.38
+    },
+    {
+      "academic_year": 2024,
+      "entrance_exam": "MHT CET",
+      "cutoff_count": 12300,
+      "avg_closing_rank": 95614.78
+    },
+    {
+      "academic_year": 2024,
+      "entrance_exam": "MHT CET (Pharmacy)",
+      "cutoff_count": 1236,
+      "avg_closing_rank": 25677.51
+    },
+    {
+      "academic_year": 2024,
+      "entrance_exam": "JEE Main (MHT-CET AI)",
+      "cutoff_count": 574,
+      "avg_closing_rank": 41201.46
+    },
+    {
+      "academic_year": 2024,
+      "entrance_exam": "MHT CET (AI)",
+      "cutoff_count": 92,
+      "avg_closing_rank": 171762.45
+    },
+    {
+      "academic_year": 2023,
+      "entrance_exam": "MHT CET",
+      "cutoff_count": 4414,
+      "avg_closing_rank": 83038.11
+    },
+    {
+      "academic_year": 2022,
+      "entrance_exam": "MHT CET",
+      "cutoff_count": 4038,
+      "avg_closing_rank": 73034.57
+    }
+  ],
+  "top_15_categories": [
+    {
+      "category": "OPEN",
+      "cutoff_count": 22088,
+      "best_closing_rank": 36,
+      "max_closing_rank": 179609
+    },
+    {
+      "category": "TFWS",
+      "cutoff_count": 1523,
+      "best_closing_rank": 832,
+      "max_closing_rank": 179296
+    },
+    {
+      "category": "EWS",
+      "cutoff_count": 1323,
+      "best_closing_rank": 95,
+      "max_closing_rank": 179595
+    },
+    {
+      "category": "All India",
+      "cutoff_count": 666,
+      "best_closing_rank": 613,
+      "max_closing_rank": 189499
+    },
+    {
+      "category": "MI",
+      "cutoff_count": 451,
+      "best_closing_rank": 5063,
+      "max_closing_rank": 179453
+    },
+    {
+      "category": "ST",
+      "cutoff_count": 394,
+      "best_closing_rank": 13224,
+      "max_closing_rank": 178738
+    },
+    {
+      "category": "OBC",
+      "cutoff_count": 181,
+      "best_closing_rank": 99,
+      "max_closing_rank": 177785
+    },
+    {
+      "category": "SC",
+      "cutoff_count": 88,
+      "best_closing_rank": 1094,
+      "max_closing_rank": 177368
+    },
+    {
+      "category": "ORPHAN",
+      "cutoff_count": 52,
+      "best_closing_rank": 608,
+      "max_closing_rank": 177967
+    },
+    {
+      "category": "DEFRNT2S",
+      "cutoff_count": 16,
+      "best_closing_rank": 1283,
+      "max_closing_rank": 137403
+    },
+    {
+      "category": "DEFRNT3S",
+      "cutoff_count": 9,
+      "best_closing_rank": 1639,
+      "max_closing_rank": 109817
+    },
+    {
+      "category": "SEBC",
+      "cutoff_count": 6,
+      "best_closing_rank": 40115,
+      "max_closing_rank": 173956
+    },
+    {
+      "category": "DEFRVJS",
+      "cutoff_count": 5,
+      "best_closing_rank": 243,
+      "max_closing_rank": 73402
+    },
+    {
+      "category": "LEGENDS",
+      "cutoff_count": 4,
+      "best_closing_rank": 19608,
+      "max_closing_rank": 80975
+    },
+    {
+      "category": "GNT2S",
+      "cutoff_count": 3,
+      "best_closing_rank": 139782,
+      "max_closing_rank": 162530
+    }
+  ]
+}

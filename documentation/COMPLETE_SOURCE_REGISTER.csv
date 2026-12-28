@@ -1,0 +1,11 @@
+website_name,official_url,department,dataset,years,format,access_status,records_imported,requires_manual_download
+Maharashtra CET Cell FE Portal,https://fe2025.mahacet.org/,State CET Cell Maharashtra,Engineering CAP Cutoffs,2022-2024,PDF,HTTP 200,21418,No
+DoHE Institutions of National Importance,https://www.dohe-education.gov.in/,Ministry of Education,INI Directory,2025,PDF,HTTP 200,124,No
+UGC Autonomous Colleges,https://www.ugc.gov.in/colleges/Autonomous_Colleges,UGC India,Autonomous Colleges List,2026,PDF,HTTP 200,1821,No
+JoSAA Admissions,https://josaa.admissions.nic.in/,JoSAA / NIC,IIT/NIT/IIIT/GFTI OR-CR,2016-2026,ASP.NET WebForms,Interactive Postback,0,Yes
+CSAB,https://csab.nic.in/,CSAB / NIC,Special Rounds OR-CR,2021-2026,ASP.NET WebForms,Interactive Postback,0,Yes
+NIRF,https://www.nirfindia.org/,MoE / NIRF,Rankings & Median Salary,2021-2024,HTML/PDF,HTTP 403,0,Yes
+MCC,https://mcc.nic.in/,DGHS / MCC,NEET UG Counselling,2021-2025,HTML/PDF,HTTP 403,0,Yes
+AISHE Dashboard,https://dashboard.aishe.gov.in/,MoE / AISHE,All-India HEI Directory,2021-2024,Angular SPA,SSL Error,0,Yes
+AICTE,https://www.aicte-india.org/,AICTE,Approved Technical Institutes,2021-2025,Dashboard,Timeout,0,Yes
+data.gov.in,https://data.gov.in/,NIC OGD,Open Gov Datasets,Various,CSV/API,HTTP 403,0,Yes

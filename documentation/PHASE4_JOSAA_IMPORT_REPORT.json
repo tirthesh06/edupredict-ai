@@ -1,0 +1,24 @@
+{
+  "imported_at": "2026-12-27T17:44:27.805203+00:00",
+  "records_imported": 0,
+  "database_modified": false,
+  "total_colleges_before": 2353,
+  "total_colleges_after": 2353,
+  "total_cutoffs_before": 33343,
+  "total_cutoffs_after": 33343,
+  "verified_official_josaa_cutoffs": 0,
+  "reference_pdfs_downloaded": [
+    {
+      "filename": "josaa_business_rules_2025.pdf",
+      "url": "https://cdnbbsr.s3waas.gov.in/s313111c20aee51aeb480ecbd988cd8cc9/uploads/2025/05/2025062021.pdf",
+      "bytes": 1990159,
+      "sha256": "3fdb7cc804af6233ec9bdf6314a2d072231dc16d25abe77888941e6eb14e8acb"
+    },
+    {
+      "filename": "josaa_special_eligibility_2025.pdf",
+      "url": "https://cdnbbsr.s3waas.gov.in/s313111c20aee51aeb480ecbd988cd8cc9/uploads/2025/05/2025060767.pdf",
+      "bytes": 679734,
+      "sha256": "8176862833efbe16be78ed0fda785801dee75860d9f9c6c1fcd31e9515e5db3b"
+    }
+  ]
+}

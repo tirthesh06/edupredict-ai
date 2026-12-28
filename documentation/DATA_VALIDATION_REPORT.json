@@ -1,0 +1,14 @@
+{
+  "generated_at": "2026-12-27T17:20:47.437775+00:00",
+  "total_raw_parsed": 1995,
+  "valid_unique_records": 1945,
+  "duplicates_removed": 48,
+  "rejected_records": 2,
+  "classification_breakdown": {
+    "OFFICIAL_BUT_PARTIAL": 1945,
+    "VERIFIED_OFFICIAL_COMPLETE_FEES_CUTOFFS": 0,
+    "NEEDS_REVIEW": 0,
+    "REJECTED": 2
+  },
+  "note": "Records are classified OFFICIAL_BUT_PARTIAL because UGC & DoHE official sources publish verified institution name, state, city, and affiliating university, but do not publish tuition fees, placement packages, or exam cutoffs in those files."
+}

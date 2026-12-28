@@ -1,0 +1,9 @@
+{
+  "imported_at": "2026-12-27T17:20:47.578601+00:00",
+  "dry_run_valid_rows": 1945,
+  "inserted": 0,
+  "updated": 1945,
+  "rejected": 2,
+  "total_colleges_in_db_after_import": 1992,
+  "idempotency_verified": true
+}

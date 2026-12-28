@@ -1,0 +1,28 @@
+{
+  "timestamp_utc": "2026-12-27T18:38:53.171924+00:00",
+  "backup_file": "d:\\EDUPREDICT AI\\edupredict-ai\\backups\\edupredict_pre_phase14_backup.db",
+  "backup_integrity_check": "ok",
+  "restore_test_integrity": "ok",
+  "restore_test_colleges": 3697,
+  "restore_test_cutoffs": 38745,
+  "synthetic_records": {
+    "colleges": 47,
+    "admission_cutoffs": 11925,
+    "admission_records": 1000,
+    "students_matching_demo_pattern": 100
+  },
+  "official_records_preserved": {
+    "colleges": 3650,
+    "admission_cutoffs": 26820,
+    "total_users": 58,
+    "non_demo_users": 54
+  },
+  "fk_dependencies_on_synthetic_colleges": {
+    "college_branches": 198,
+    "college_recommendations": 143,
+    "saved_colleges": 1,
+    "counselling_history": 1
+  },
+  "destructive_delete_executed": false,
+  "status": "AWAITING_EXPLICIT_USER_APPROVAL"
+}
